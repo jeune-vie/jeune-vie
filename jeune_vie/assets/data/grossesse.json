@@ -1,0 +1,1743 @@
+{
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "month": 1,
+      "title": "Semaine 1",
+      "baby": {
+        "size": "non mesurable",
+        "weight": "—",
+        "comparison": "microscopique",
+        "development": "En obstétrique, la semaine 1 est comptée à partir du premier jour des dernières règles. À ce stade très précoce, il est possible que la conception n’ait pas encore eu lieu, mais l’organisme maternel se prépare activement à l’éventuelle implantation. L’endomètre s’épaissit sous l’influence hormonale pour devenir un environnement accueillant, et l’ovulation se profile généralement dans les jours suivants. Si une fécondation survient plus tard, l’œuf fécondé entamera des divisions rapides et migrera le long de la trompe vers la cavité utérine. Aucune structure d’organe n’est encore formée à ce moment‑ci : on parle de stades cellulaires et de conditions favorables à la nidation. Les repères de taille sont donc symboliques et non mesurables. Les variations d’un cycle à l’autre sont normales, et les trajectoires individuelles diffèrent sans que cela soit inquiétant. Les informations présentées ici visent à offrir des repères pédagogiques et rassurants, en soulignant que le développement suit une chronologie générale, mais qu’il reste propre à chaque grossesse.",
+        "organs": {
+          "heart": { "present": false, "developmentStage": "Le cœur n’est pas encore constitué. Durant cette semaine de référence, on se situe avant l’organogénèse proprement dite. Les bases qui permettront plus tard la mise en place des tissus cardiaques dépendent d’une implantation réussie et de la différenciation progressive des feuillets embryonnaires. À ce stade, il s’agit d’un temps de préparation : l’environnement utérin se rend réceptif, et l’embryon, lorsqu’il sera formé et implanté, organisera ses premières ébauches vasculaires avant l’apparition d’un rythme. Le pourcentage proposé est une estimation pédagogique visant seulement à situer la précocité du processus.", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "brain": { "present": false, "developmentStage": "Le cerveau n’existe pas encore comme organe. Les fondations du futur système nerveux dépendent d’étapes à venir : implantation, formation du disque embryonnaire, puis différenciation des feuillets. À ce moment très précoce, on parle plutôt de conditions de départ qu’un organisme met en place pour permettre, plus tard, la neurulation. Le calendrier réel varie d’une grossesse à l’autre, et l’absence d’organes formés ici est parfaitement normale. Les pourcentages ne sont qu’un repère pédagogique, non un indicateur clinique.", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "lungs": { "present": false, "developmentStage": "Les poumons sont absents à ce stade. L’appareil respiratoire ne se développera que bien plus tard, après les premières étapes de différenciation embryonnaire. Ce moment correspond surtout à une préparation maternelle et, le cas échéant, à des phases cellulaires initiales. La maturation pulmonaire est un processus long, qui s’étale sur de nombreuses semaines et se poursuit jusqu’à la fin de la grossesse. Le pourcentage fourni est un simple repère éducatif pour illustrer l’extrême précocité de la période.", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "liver": { "present": false, "developmentStage": "Le foie, organe clé du métabolisme, n’est pas présent à la semaine 1. Son émergence s’inscrit dans l’organogénèse ultérieure, après la mise en place des feuillets embryonnaires et des premières structures. À ce stade, rien n’indique une progression organique mesurable ; il s’agit d’un temps préparatoire. Lorsque le développement hépatique débutera, il participera à des fonctions essentielles, mais pour l’instant, on reste dans une phase conceptuelle et conditionnelle. Le pourcentage avancé est pédagogique et non clinique.", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "kidneys": { "present": false, "developmentStage": "Les reins n’existent pas encore. Leur formation suit une séquence ordonnée qui interviendra plus tard, avec différentes étapes rénales embryonnaires. Durant cette semaine de référence, aucune structure rénale n’est identifiable : on se situe avant l’implantation et l’organisation embryonnaire. Cela est strictement conforme au déroulé habituel du développement. Le pourcentage communiqué sert de repère pédagogique pour illustrer l’absence d’avancée organique mesurable à ce moment.", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": false, "developmentStage": "Le système digestif n’est pas encore en cours de formation. Les étapes qui conduiront à la constitution du tube digestif et de ses dérivés surviennent après l’implantation et la mise en place du disque embryonnaire. Pour l’instant, le corps maternel se prépare et, si une fécondation a eu lieu ou survient bientôt, l’embryon traversera des stades cellulaires fondamentaux. Les pourcentages affichés sont des estimations pédagogiques destinées à situer le caractère très précoce de la période.", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "nervousSystem": { "present": false, "developmentStage": "Le système nerveux n’est pas établi. Les premières étapes neuro‑embryologiques (comme la neurulation) apparaîtront plus tard dans le premier trimestre. À la semaine 1, on évoque surtout un contexte hormonal et utérin propice à la poursuite éventuelle du développement. Il n’existe pas de mesure organique pertinente ici, seulement des jalons temporels généraux. Le pourcentage proposé est un repère pédagogique et ne décrit pas une progression clinique réelle.", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "skeleton": { "present": false, "developmentStage": "Le squelette est absent à ce stade. Les éléments qui deviendront plus tard les structures cartilagineuses puis osseuses émergeront bien après les toutes premières étapes embryonnaires. À la semaine 1, rien n’indique un début de formation squelettique : l’accent est mis sur la préparation de l’organisme et, si elle a lieu, sur la future implantation. Le pourcentage communiqué est une simple estimation pédagogique pour illustrer la précocité.", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "muscles": { "present": false, "developmentStage": "Les muscles ne sont pas en cours de formation. Le développement musculaire suit des phases coordonnées avec le squelette et le système nerveux, beaucoup plus tard dans le premier trimestre. À ce moment de référence, il n’y a pas d’organe présent, et c’est exactement ce qui est attendu. Le pourcentage avancé n’est pas une mesure médicale, mais un repère pédagogique pour comprendre que l’on se situe avant l’organogénèse.", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": [
+          "Progestérone dominante",
+          "Œstrogènes en ajustement",
+          "hCG en apparition progressive (selon le moment)",
+          "LH et FSH en diminution (cycle en transition)"
+        ],
+        "physiologicalChanges": "La semaine 1 correspond le plus souvent au début d’un nouveau cycle. Le corps met en place des conditions favorables à une éventuelle conception, sous l’effet de la progestérone et des œstrogènes. Certaines personnes ne ressentent aucun changement, d’autres décrivent de discrètes variations d’énergie, de sommeil ou d’appétit. Le col de l’utérus et l’endomètre évoluent progressivement pour accueillir, le cas échéant, un embryon en cours de migration. Tout cela reste très subtil et peut passer inaperçu. Il n’y a rien à rechercher activement : une hygiène de vie régulière, l’écoute de ses besoins et la réduction du stress constituent déjà un accompagnement pertinent. Les trajectoires individuelles sont diverses et normales ; l’absence de signe n’est pas un motif d’inquiétude.",
+        "feelings": "Physique : repères de cycle habituels, parfois fatigue légère et sensibilité des seins. Digestion et sommeil variables selon le rythme de vie. Mental : mélange d’attente, d’espoir et parfois d’appréhension, tout est normal. Émotionnel : besoin de repères, envie de se renseigner et de se projeter. Clé : bienveillance envers soi, écoute de ses besoins et rythme personnel.",
+        "possibleSymptoms": [
+          "Absence possible de signes, ce qui est tout à fait normal",
+          "Fatigue légère en fin de journée, souvent fluctuante",
+          "Sensibilité des seins ou sensation de lourdeur discrète",
+          "Petites variations d’humeur liées à l’attente et à la fatigue",
+          "Ballonnements ou sensation de ventre plus tendu après les repas",
+          "Envies d’uriner un peu plus fréquentes selon l’hydratation",
+          "Odeurs perçues plus fortement pour certains aliments ou parfums",
+          "Sommeil parfois plus court ou plus profond que d’habitude",
+          "Appétit légèrement augmenté ou, à l’inverse, moindre intérêt alimentaire",
+          "Aucun symptôme ressenti, et cela reste parfaitement rassurant"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Visez une alimentation simple, variée et régulière, riche en fruits, légumes, céréales complètes et sources de protéines de qualité (légumineuses, œufs, poissons adaptés, volailles). L’hydratation est importante : répartissez l’eau tout au long de la journée. Les folates (vitamine B9) avant et au début de la grossesse sont souvent recommandés par les référentiels de santé ; discutez des compléments avec un professionnel si besoin. Évitez l’alcool et limitez les produits à risque microbiologique (aliments crus ou insuffisamment cuits) selon les recommandations locales. L’objectif est d’apporter des nutriments variés sans chercher la perfection : une approche sereine, à l’écoute de la tolérance et de la faim, soutient efficacement l’organisme.",
+          "keyNutrients": [
+            "Folates (vitamine B9)",
+            "Fer",
+            "Iode",
+            "Vitamine D",
+            "Calcium",
+            "DHA/Oméga‑3 (poissons gras adaptés)",
+            "Fibres",
+            "Protéines de qualité",
+            "Hydratation adéquate"
+          ],
+          "notes": "Ces conseils sont généraux et informatifs. Ils ne constituent pas une prescription et ne comportent pas de dosage. Les recommandations peuvent varier selon le contexte individuel et local. En cas de question, d’allergie ou de régime spécifique, un avis de professionnel de santé est recommandé."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : avant le coucher, 5 à 10 minutes de respiration lente et profonde puis un verre d’eau par petites gorgées peuvent favoriser détente et sommeil.",
+      "reassuringMessage": "À la semaine 1, il est normal de ne rien percevoir et de ne pas pouvoir mesurer d’évolution embryonnaire. Le corps crée peu à peu un cadre propice, et chaque cycle possède ses propres rythmes. Accordez‑vous de la bienveillance, restez attentive à votre confort, et avancez pas à pas. Les informations fournies ici sont destinées à éclairer sans inquiéter : elles constituent des repères pédagogiques basés sur des sources reconnues, tout en respectant la variabilité de chaque histoire personnelle."
+    },
+    {
+      "weekNumber": 2,
+      "month": 1,
+      "title": "Semaine 2",
+      "baby": {
+        "size": "non mesurable",
+        "weight": "—",
+        "comparison": "microscopique",
+        "development": "Stade très précoce. S’il y a eu conception, les cellules poursuivent leurs divisions avant l’implantation.",
+        "organs": {
+          "heart": { "present": false, "developmentStage": "Précurseurs", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "brain": { "present": false, "developmentStage": "Précurseurs", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "lungs": { "present": false, "developmentStage": "Précurseurs", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "liver": { "present": false, "developmentStage": "Précurseurs", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "kidneys": { "present": false, "developmentStage": "Précurseurs", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": false, "developmentStage": "Précurseurs", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "nervousSystem": { "present": false, "developmentStage": "Précurseurs", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "skeleton": { "present": false, "developmentStage": "Précurseurs", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" },
+          "muscles": { "present": false, "developmentStage": "Précurseurs", "estimatedCompletion": "≈ 0–5 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Progestérone", "hCG en progression (si grossesse confirmée)", "Œstrogènes modérés"],
+        "physiologicalChanges": "Adaptations hormonales précoces ; variations légères possibles.",
+        "feelings": "Physique : ovulation/fécondation possible, peu ou pas de signes spécifiques. Sensibilité mammaire discrète, tiraillements pelviens légers. Mental : attention portée aux sensations, impatience et espoir fréquents. Émotionnel : humeur changeante selon la fatigue et le stress. Clé : rythme régulier, hydratation et alimentation simple.",
+        "possibleSymptoms": [
+          "Glaire plus abondante/filante",
+          "Crampes légères ou point de côté",
+          "Libido parfois augmentée",
+          "Seins légèrement sensibles",
+          "Fatigue légère ou somnolence",
+          "Appétit variable, envies/aversions discrètes",
+          "Ballonnements modérés"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Fruits, légumes, céréales complètes ; hydratation régulière.",
+          "keyNutrients": ["Folates", "Fer", "Iode", "DHA/Oméga‑3"],
+          "notes": "Sans dosage ; en cas de question, demander un avis médical."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : une marche douce de 10–15 minutes et une collation simple (ex. yaourt, banane, quelques amandes) aident souvent à stabiliser l’énergie.",
+      "reassuringMessage": "Il est normal de ne pas “ressentir” grand-chose à ce stade. Vous avancez pas à pas."
+    },
+    {
+      "weekNumber": 3,
+      "month": 1,
+      "title": "Semaine 3",
+      "baby": {
+        "size": "≈ 0,1–0,2 mm",
+        "weight": "—",
+        "comparison": "plus petit qu’un grain de pavot",
+        "development": "Début d’implantation et premières étapes du développement embryonnaire.",
+        "organs": {
+          "heart": { "present": false, "developmentStage": "Précurseurs embryonnaires", "estimatedCompletion": "≈ 0–8 % (estimation pédagogique)" },
+          "brain": { "present": false, "developmentStage": "Précurseurs embryonnaires", "estimatedCompletion": "≈ 0–8 % (estimation pédagogique)" },
+          "lungs": { "present": false, "developmentStage": "Précurseurs embryonnaires", "estimatedCompletion": "≈ 0–8 % (estimation pédagogique)" },
+          "liver": { "present": false, "developmentStage": "Précurseurs embryonnaires", "estimatedCompletion": "≈ 0–8 % (estimation pédagogique)" },
+          "kidneys": { "present": false, "developmentStage": "Précurseurs embryonnaires", "estimatedCompletion": "≈ 0–8 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": false, "developmentStage": "Précurseurs embryonnaires", "estimatedCompletion": "≈ 0–8 % (estimation pédagogique)" },
+          "nervousSystem": { "present": false, "developmentStage": "Précurseurs embryonnaires", "estimatedCompletion": "≈ 0–8 % (estimation pédagogique)" },
+          "skeleton": { "present": false, "developmentStage": "Précurseurs embryonnaires", "estimatedCompletion": "≈ 0–8 % (estimation pédagogique)" },
+          "muscles": { "present": false, "developmentStage": "Précurseurs embryonnaires", "estimatedCompletion": "≈ 0–8 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["hCG en montée (début)", "Progestérone dominante", "Œstrogènes présents"],
+        "physiologicalChanges": "Début de modifications hormonales ; sensations discrètes possibles.",
+        "feelings": "Physique : seins plus sensibles, tiraillements pelviens discrets, fatigue variable. Sensoriel : odeurs perçues plus intensément chez certaines personnes. Mental : pensées centrées sur l’implantation, besoin de réassurance. Émotionnel : excitation et appréhension coexistent souvent. Clé : repos fractionné, marche douce, hydratation.",
+        "possibleSymptoms": [
+          "Fatigue ou somnolence",
+          "Seins sensibles/tendus",
+          "Ballonnements ou gaz",
+          "Odeurs plus marquées",
+          "Envies d’uriner un peu plus fréquentes",
+          "Sensation de chaleur passagère",
+          "Appétit changeant"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas équilibrés et fractionnés si besoin ; hydratation.",
+          "keyNutrients": ["Folates", "Fer", "Iode", "Vitamine D"],
+          "notes": "Conseils généraux uniquement ; pas de dosage médical."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : en cas de nausées, tester de petites gorgées d’eau fraîche ou une infusion douce au gingembre (selon tolérance) et fractionner les repas.",
+      "reassuringMessage": "Ces premiers jours sont souvent invisibles. Votre corps sait s’adapter doucement."
+    },
+    {
+      "weekNumber": 4,
+      "month": 1,
+      "title": "Semaine 4",
+      "baby": {
+        "size": "≈ 1–2 mm",
+        "weight": "quelques mg",
+        "comparison": "grain de riz",
+        "development": "Implantation terminée ; débuts de la mise en place des feuillets embryonnaires.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Précurseurs en formation", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Précurseurs en formation", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Précurseurs en formation", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Précurseurs en formation", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Précurseurs en formation", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Précurseurs en formation", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Précurseurs en formation", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ébauches", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Ébauches", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["hCG en hausse", "Progestérone élevée", "Œstrogènes en évolution"],
+        "physiologicalChanges": "Adaptations précoces : fatigue, variations d’appétit possibles.",
+        "feelings": "Physique : tiraillements légers dans le bas‑ventre, seins lourds, fatigue. Sensoriel : nausées possibles à différents moments de la journée. Mental : besoin de repères fiables et de simplicité. Émotionnel : montagnes russes normales au premier trimestre. Clé : fractionner les repas, respirations lentes, tolérance personnelle.",
+        "possibleSymptoms": [
+          "Fatigue marquée en fin de journée",
+          "Nausées ou haut‑le‑cœur",
+          "Hypersensibilité aux odeurs",
+          "Tensions mammaires/aréoles plus foncées",
+          "Envies d’uriner plus fréquentes",
+          "Troubles du sommeil (réveils précoces)",
+          "Variations d’humeur"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Alimentation variée ; petites portions si nausées.",
+          "keyNutrients": ["Folates", "Fer", "Iode", "DHA/Oméga‑3"],
+          "notes": "Sans dosage ; en cas de besoin spécifique, consulter un professionnel."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : si les odeurs vous gênent, privilégiez des repas froids/tièdes, aérez la cuisine et préparez les repas aux moments où vous vous sentez le mieux.",
+      "reassuringMessage": "Beaucoup de femmes ne ressentent que peu de signes à ce stade : c’est normal."
+    },
+    {
+      "weekNumber": 5,
+      "month": 2,
+      "title": "Semaine 5",
+      "baby": {
+        "size": "≈ 2–3 mm",
+        "weight": "—",
+        "comparison": "graine de pomme",
+        "development": "Début de formation des structures majeures ; les bases du cœur et du cerveau se précisent.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Ébauche ; premières contractions à venir", "estimatedCompletion": "≈ 10–15 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Tube neural en évolution", "estimatedCompletion": "≈ 10–15 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Ébauche pulmonaire", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Ébauche hépatique", "estimatedCompletion": "≈ 10–15 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Ébauche rénale", "estimatedCompletion": "≈ 5–10 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Ébauche digestive", "estimatedCompletion": "≈ 10–15 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Début d’organisation", "estimatedCompletion": "≈ 10–15 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Cartilage primitif", "estimatedCompletion": "≈ 10–15 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Éléments précoces", "estimatedCompletion": "≈ 10–15 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["hCG élevée", "Progestérone dominante", "Œstrogènes en progression"],
+        "physiologicalChanges": "Fatigue fréquente ; odorat et goûts modifiés possibles.",
+        "feelings": "Physique : nausées et reflux possibles, salivation accrue chez certaines personnes. Seins tendus, réseau veineux visible, tiraillements ligamentaires légers. Mental : besoin d’écoute, d’adaptation du rythme quotidien. Émotionnel : émotivité plus présente, recherche de réassurance. Clé : repos, petites portions, boissons fraîches tolérées.",
+        "possibleSymptoms": [
+          "Nausées avec ou sans vomissements",
+          "Fatigue marquée et somnolence",
+          "Seins sensibles/tendus, aréoles plus foncées",
+          "Reflux, ballonnements, hypersalivation",
+          "Envies d’uriner plus fréquentes",
+          "Aversions/Envies alimentaires",
+          "Vertiges légers en cas de lever rapide"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas doux, fractionnés ; hydratation régulière.",
+          "keyNutrients": ["Folates", "Fer", "Iode", "Vitamine D"],
+          "notes": "Sans dosage ; éviter l’alcool ; demander conseil en cas de doute."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : au réveil, grignoter quelques biscuits secs avant de se lever peut atténuer les nausées matinales ; levez‑vous lentement.",
+      "reassuringMessage": "Les signes varient beaucoup d’une personne à l’autre. Vous êtes sur la bonne voie."
+    },
+    {
+      "weekNumber": 6,
+      "month": 2,
+      "title": "Semaine 6",
+      "baby": {
+        "size": "≈ 4–6 mm",
+        "weight": "—",
+        "comparison": "lentille",
+        "development": "Les battements cardiaques peuvent débuter ; formation des bourgeons des membres.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Premières contractions", "estimatedCompletion": "≈ 15–20 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Développement du tube neural", "estimatedCompletion": "≈ 15–20 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Ébauche pulmonaire", "estimatedCompletion": "≈ 10–15 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Ébauche ; premières fonctions de synthèse à venir", "estimatedCompletion": "≈ 15–20 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Ébauche", "estimatedCompletion": "≈ 10–15 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Tube digestif primitif", "estimatedCompletion": "≈ 15–20 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Organisation précoce", "estimatedCompletion": "≈ 15–20 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Cartilage ; segmentation", "estimatedCompletion": "≈ 15–20 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Éléments en formation", "estimatedCompletion": "≈ 15–20 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["hCG élevée", "Progestérone", "Œstrogènes en hausse", "Relaxine (faible)"],
+        "physiologicalChanges": "Nausées fréquentes ; fatigue ; odorat plus sensible.",
+        "feelings": "Physique : nausées parfois plus intenses, transit lent, constipation possible. Seins volumineux et sensibles, mictions fréquentes. Mental : irritabilité ou sensibilité émotionnelle normale. Émotionnel : besoin de soutien et de validation. Clé : alimentation tolérée, marche douce, sommeil fractionné si utile.",
+        "possibleSymptoms": [
+          "Nausées et/ou vomissements",
+          "Fatigue importante",
+          "Constipation ou reflux",
+          "Hypersensibilité aux odeurs et au goût",
+          "Seins douloureux/volumineux",
+          "Mictions fréquentes",
+          "Vertiges à l’effort ou en cas de chaleur"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Petits repas, aliments tolérés ; gingembre possible (avis médical si doute).",
+          "keyNutrients": ["Folates", "Fer", "Iode", "Vitamine B6"],
+          "notes": "Sans dosage ; rester à l’écoute de votre tolérance."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : si vomissements, privilégiez micro‑gorgées d’eau ou d’eau citronnée, repos tête surélevée et éviter les pièces à odeurs fortes.",
+      "reassuringMessage": "Les nausées et la fatigue sont courantes et variables ; cela peut évoluer rapidement."
+    },
+    {
+      "weekNumber": 7,
+      "month": 2,
+      "title": "Semaine 7",
+      "baby": {
+        "size": "≈ 7–10 mm",
+        "weight": "—",
+        "comparison": "myrtille",
+        "development": "Visage et membres se précisent ; le cœur poursuit sa maturation.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Rythme en place", "estimatedCompletion": "≈ 15–25 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Zones cérébrales se différencient", "estimatedCompletion": "≈ 15–25 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Ébauches bronches", "estimatedCompletion": "≈ 10–20 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions initiales en préparation", "estimatedCompletion": "≈ 15–25 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Mise en place progressive", "estimatedCompletion": "≈ 10–20 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Intestin en formation", "estimatedCompletion": "≈ 15–25 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Connexions précoces", "estimatedCompletion": "≈ 15–25 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Cartilage et segmentation", "estimatedCompletion": "≈ 15–25 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Débuts musculaires", "estimatedCompletion": "≈ 15–25 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["hCG", "Progestérone", "Œstrogènes"],
+        "physiologicalChanges": "Somnolence ; appétit variable ; émotions fluctuantes possibles.",
+        "feelings": "Physique : somnolence et besoin de siestes, goûts changeants, ballonnements. Sensoriel : odeurs plus marquées, aversions possibles. Mental : charge émotionnelle variable, larmes plus faciles. Émotionnel : vulnérabilité normale du 1er trimestre. Clé : routine douce, pauses, soutien social.",
+        "possibleSymptoms": [
+          "Nausées ou haut‑le‑cœur",
+          "Seins sensibles/tendus",
+          "Ballonnements et gaz",
+          "Somnolence, fatigue importante",
+          "Maux de tête légers",
+          "Appétit capricieux (envies/aversions)",
+          "Irritabilité ou émotivité"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Aliments simples et digestes ; hydratation régulière.",
+          "keyNutrients": ["Folates", "Fer", "Iode", "Vitamine D"],
+          "notes": "Sans dosage ; éviter l’alcool et limiter certains fromages non pasteurisés."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : des siestes courtes (15–20 min) et un coussin pour dormir sur le côté peuvent améliorer nettement la récupération.",
+      "reassuringMessage": "Votre corps travaille intensément. Repos et douceur sont vos alliés."
+    },
+    {
+      "weekNumber": 8,
+      "month": 2,
+      "title": "Semaine 8",
+      "baby": {
+        "size": "≈ 14–20 mm",
+        "weight": "—",
+        "comparison": "framboise",
+        "development": "Les organes principaux sont en place à l’état embryonnaire ; croissance continue.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Contractions régulières", "estimatedCompletion": "≈ 20–25 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Différenciation en cours", "estimatedCompletion": "≈ 20–25 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Arborescence bronchiolaire précoce", "estimatedCompletion": "≈ 10–20 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions hépatiques émergentes", "estimatedCompletion": "≈ 20–25 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Développement continu", "estimatedCompletion": "≈ 15–20 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Allongement intestinal", "estimatedCompletion": "≈ 20–25 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Connexions en progression", "estimatedCompletion": "≈ 20–25 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification débute bientôt", "estimatedCompletion": "≈ 20–25 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Fibres en constitution", "estimatedCompletion": "≈ 20–25 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["hCG", "Progestérone dominante", "Œstrogènes"],
+        "physiologicalChanges": "Nausées possibles ; odorat accru ; fatigue courante.",
+        "feelings": "Physique : progression des nausées, parfois amélioration en fin de semaine. Fatigue encore marquée, seins sensibles, tiraillements ligamentaires discrets. Mental : besoin d’adapter l’organisation quotidienne. Émotionnel : alternance de confiance et d’inquiétudes normales. Clé : micro‑siestes, collations riches en protéines/fibres.",
+        "possibleSymptoms": [
+          "Nausées (matin/après‑midi/soir)",
+          "Fatigue persistante",
+          "Hypersensibilité aux odeurs",
+          "Reflux, ballonnements, constipation",
+          "Sensibilité mammaire",
+          "Vertiges en cas de lever trop rapide",
+          "Sommeil fragmenté"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas fractionnés ; apport en protéines et fibres.",
+          "keyNutrients": ["Folates", "Fer", "Iode", "Vitamine B6"],
+          "notes": "Sans dosage ; privilégier l’hygiène alimentaire."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : étirements doux du dos/épaules et douche tiède en fin de journée aident à relâcher les tensions liées à la fatigue.",
+      "reassuringMessage": "Les sensations varient ; écouter votre corps est essentiel."
+    },
+    {
+      "weekNumber": 9,
+      "month": 3,
+      "title": "Semaine 9",
+      "baby": {
+        "size": "≈ 22–30 mm",
+        "weight": "≈ 2–4 g",
+        "comparison": "cerise",
+        "development": "Doigts et orteils se dessinent ; mouvements précoces non perçus.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Structure plus définie", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Croissance rapide", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Arborescence en progression", "estimatedCompletion": "≈ 15–20 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions hépatiques naissantes", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction rénale en approche", "estimatedCompletion": "≈ 20–25 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Intestin se positionne", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Connexions accrues", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification débute", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements réflexes précoces", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["hCG", "Progestérone", "Œstrogènes"],
+        "physiologicalChanges": "Nausées possibles ; transit lent ; fatigue.",
+        "feelings": "Physique : doigts/orteils se dessinent côté bébé, côté mère les nausées peuvent persister mais parfois s’atténuer. Transit lent et brûlures d’estomac possibles. Mental : confiance qui s’installe progressivement. Émotionnel : besoin d’informations fiables et rassurantes. Clé : hydratation régulière, repas légers et fréquents.",
+        "possibleSymptoms": [
+          "Nausées ou vomissements",
+          "Somnolence et fatigue",
+          "Brûlures d’estomac/reflux",
+          "Constipation ou transit lent",
+          "Maux de tête légers",
+          "Envies/aversions alimentaires",
+          "Urines plus fréquentes"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Fruits, légumes, céréales ; protéines maigres.",
+          "keyNutrients": ["Folates", "Fer", "Iode", "Vitamine D"],
+          "notes": "Sans dosage ; privilégier des repas légers et réguliers."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : en cas de reflux, surélever légèrement la tête du lit et éviter les repas copieux tardifs peut améliorer le confort nocturne.",
+      "reassuringMessage": "Vous progressez. Les inconforts ont tendance à s’améliorer au fil des semaines."
+    },
+    {
+      "weekNumber": 10,
+      "month": 3,
+      "title": "Semaine 10",
+      "baby": {
+        "size": "≈ 31–40 mm",
+        "weight": "≈ 4–6 g",
+        "comparison": "fraise",
+        "development": "Les organes sont formés à l’état immature ; croissance et affinement en cours.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Structure consolidée", "estimatedCompletion": "≈ 25–35 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Développement des hémisphères", "estimatedCompletion": "≈ 25–35 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Ramifications précoces", "estimatedCompletion": "≈ 15–25 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions augmentent", "estimatedCompletion": "≈ 25–35 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Début d’activité à venir", "estimatedCompletion": "≈ 20–30 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Mise en place continue", "estimatedCompletion": "≈ 25–35 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Connexions en hausse", "estimatedCompletion": "≈ 25–35 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification en cours", "estimatedCompletion": "≈ 25–35 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements subtils", "estimatedCompletion": "≈ 25–35 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["hCG", "Progestérone", "Œstrogènes"],
+        "physiologicalChanges": "Évolution variable des nausées ; énergie fluctuante.",
+        "feelings": "Physique : organes fœtaux immatures mais en place ; côté mère, la fatigue peut rester, les nausées parfois décroissent. Mental : regain d’énergie progressif chez certaines personnes. Émotionnel : soulagement et optimisme prudent. Clé : écoute de la satiété, collations saines, rythme stable.",
+        "possibleSymptoms": [
+          "Nausées (en diminution chez certaines personnes)",
+          "Constipation/transit lent",
+          "Somnolence, besoin de siestes",
+          "Ballonnements et gaz",
+          "Maux de tête légers",
+          "Sensibilité mammaire variable",
+          "Rêves plus intenses, sommeil fractionné"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Hydratation, fibres ; petites collations.",
+          "keyNutrients": ["Folates", "Fer", "Iode", "Vitamine B6"],
+          "notes": "Sans dosage ; écoutez votre faim et votre satiété."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : instaurez une routine de sommeil (écrans off 30 min avant), respiration 4‑6 et boisson tiède tolérée pour faciliter l’endormissement.",
+      "reassuringMessage": "Les variations d’énergie et d’appétit sont fréquentes. Vous avancez sereinement."
+    },
+    {
+      "weekNumber": 11,
+      "month": 3,
+      "title": "Semaine 11",
+      "baby": {
+        "size": "≈ 41–50 mm",
+        "weight": "≈ 6–10 g",
+        "comparison": "abricot",
+        "development": "Les traits du visage se précisent ; croissance soutenue.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction rythmique", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Organisation accrue", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Maturation très précoce", "estimatedCompletion": "≈ 20–25 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Activité croissante", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Début d’excrétion à venir", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Positionnement progressif", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Connexions en développement", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements plus coordonnés", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Progestérone", "Œstrogènes", "Relaxine (progression légère)"],
+        "physiologicalChanges": "Transit parfois lent ; remontées acides possibles.",
+        "feelings": "Physique : pour certaines, un léger mieux apparaît ; pour d’autres, les nausées persistent. Tiraillements ligamentaires possibles et seins encore sensibles. Mental : alternance de confiance et d’inquiétudes, besoin d’informations fiables. Émotionnel : sensibilité accrue et besoin de soutien. Clé : fractionner les repas, boire régulièrement et vous accorder des pauses.",
+        "possibleSymptoms": [
+          "Ballonnements et gaz",
+          "Brûlures d’estomac/reflux",
+          "Fatigue et somnolence",
+          "Seins sensibles/volumineux",
+          "Mictions plus fréquentes",
+          "Maux de tête légers",
+          "Constipation ou transit lent"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Fibres, protéines maigres ; hydratation.",
+          "keyNutrients": ["Folates", "Fer", "Iode", "Calcium"],
+          "notes": "Sans dosage ; fractionner les repas si inconfort."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : fractionnez les repas et gardez une gourde à portée de main ; 2–3 pauses respiration lente (3 min) dans la journée apaisent souvent les tensions.",
+      "reassuringMessage": "Les inconforts restent fréquents ; ils s’allègent souvent vers le 2e trimestre."
+    },
+    {
+      "weekNumber": 12,
+      "month": 3,
+      "title": "Semaine 12",
+      "baby": {
+        "size": "≈ 51–60 mm",
+        "weight": "≈ 10–14 g",
+        "comparison": "lime",
+        "development": "Fin du 1er trimestre proche ; les organes continuent de mûrir.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Structure efficace", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Développement cortical précoce", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Branches en formation", "estimatedCompletion": "≈ 20–25 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions augmentent", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction débutante", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Mise en place avancée", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Connexions + coordination", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification en cours", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements non perçus", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["hCG en diminution progressive", "Progestérone", "Œstrogènes"],
+        "physiologicalChanges": "Fatigue variable ; amélioration progressive souvent observée bientôt.",
+        "feelings": "Physique : les nausées reculent parfois, mais la fatigue peut persister. Sensibilité dentaire possible ; tiraillements légers. Mental : regain d’énergie progressif et besoin de réassurance. Émotionnel : optimisme prudent et envie de se projeter. Clé : sommeil régulier, marche douce, hydratation.",
+        "possibleSymptoms": [
+          "Nausées en diminution (variable)",
+          "Somnolence/fatigue résiduelle",
+          "Sensibilité dentaire/gencives",
+          "Ballonnements ou reflux",
+          "Vertiges légers au lever",
+          "Appétit en reprise progressive",
+          "Tensions ligamentaires discrètes"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas équilibrés, riches en fibres et calcium.",
+          "keyNutrients": ["Folates", "Fer", "Iode", "Calcium"],
+          "notes": "Sans dosage ; maintenir une bonne hydratation."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : une marche calme au grand air et un coucher à heure régulière favorisent l’énergie et le sommeil.",
+      "reassuringMessage": "La fin du 1er trimestre approche : beaucoup ressentent une amélioration progressive."
+    },
+    {
+      "weekNumber": 13,
+      "month": 3,
+      "title": "Semaine 13",
+      "baby": {
+        "size": "≈ 7–8 cm",
+        "weight": "≈ 20–30 g",
+        "comparison": "mandarine",
+        "development": "Entrée dans le 2e trimestre ; croissance et maturation continues.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 35–40 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Maturation progressive", "estimatedCompletion": "≈ 35–40 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Arborescence en cours", "estimatedCompletion": "≈ 20–30 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions actives", "estimatedCompletion": "≈ 35–40 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction débutante", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Déglutition en préparation", "estimatedCompletion": "≈ 35–40 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Organisation motrice", "estimatedCompletion": "≈ 35–40 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification accrue", "estimatedCompletion": "≈ 35–40 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements plus coordonnés", "estimatedCompletion": "≈ 35–40 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["hCG en baisse", "Progestérone en hausse", "Œstrogènes en hausse", "Relaxine en progression"],
+        "physiologicalChanges": "Énergie souvent en hausse ; moral plus stable.",
+        "feelings": "Physique : regain de tonus chez beaucoup de personnes ; respiration plus aisée. Quelques tiraillements ligamentaires et congestion nasale possibles. Mental : humeur plus stable et meilleure organisation du quotidien. Émotionnel : confiance grandissante, mais vigilance normale. Clé : poursuivre une activité douce et écouter son niveau d’énergie.",
+        "possibleSymptoms": [
+          "Nez bouché (congestion nasale)",
+          "Tiraillements ligamentaires",
+          "Appétit en amélioration",
+          "Ballonnements légers",
+          "Crampes de mollets nocturnes",
+          "Lombalgies modérées",
+          "Sommeil parfois haché"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Fruits, légumes, protéines ; produits laitiers ou alternatives.",
+          "keyNutrients": ["Fer", "Iode", "Calcium", "DHA/Oméga‑3"],
+          "notes": "Sans dosage ; hygiène bucco‑dentaire importante."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : 15–20 minutes de marche douce ou d’étirements légers après le repas améliorent digestion et sommeil.",
+      "reassuringMessage": "Beaucoup se sentent mieux au 2e trimestre. Prenez soin de votre énergie."
+    },
+    {
+      "weekNumber": 14,
+      "month": 4,
+      "title": "Semaine 14",
+      "baby": {
+        "size": "≈ 8–9 cm",
+        "weight": "≈ 40–50 g",
+        "comparison": "citron",
+        "development": "Croissance harmonieuse ; traits du visage plus nets ; début du lanugo.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Efficacité accrue", "estimatedCompletion": "≈ 35–45 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Maturation nerveuse", "estimatedCompletion": "≈ 35–45 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Arborescence progressive", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions soutenues", "estimatedCompletion": "≈ 35–45 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction active débutante", "estimatedCompletion": "≈ 30–40 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Déglutition et mouvements digestifs précoces", "estimatedCompletion": "≈ 35–45 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Connexions en hausse", "estimatedCompletion": "≈ 35–45 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification", "estimatedCompletion": "≈ 35–45 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus en progression", "estimatedCompletion": "≈ 35–45 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes élevés", "Progestérone élevée", "Relaxine", "Augmentation du volume sanguin"],
+        "physiologicalChanges": "Énergie en hausse ; inconforts digestifs souvent réduits.",
+        "feelings": "Physique : souffle plus court à l’effort, gencives sensibles et nez bouché possibles. Ventre qui s’arrondit davantage. Mental : meilleure tolérance au quotidien, libido variable. Émotionnel : sentiment de stabilité, mais fatigue en fin de journée. Clé : posture, étirements doux, soins bucco‑dentaires.",
+        "possibleSymptoms": [
+          "Nez bouché ou rhinite de grossesse",
+          "Gencives sensibles (saignements au brossage)",
+          "Tiraillements ligamentaires",
+          "Reflux ou ballonnements intermittents",
+          "Crampes de jambes en fin de journée",
+          "Essoufflement rapide à l’effort",
+          "Peau plus sensible au soleil"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas équilibrés ; apport en calcium et fer adaptés à l’alimentation.",
+          "keyNutrients": ["Calcium", "Fer", "Iode", "Vitamine D"],
+          "notes": "Sans dosage ; privilégier l’activité douce si possible."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : soin bucco‑dentaire doux (brosse souple, bain de bouche adapté) et humidification de l’air en cas de nez bouché.",
+      "reassuringMessage": "Chaque étape compte. Écoutez votre confort et avancez tranquillement."
+    },
+    {
+      "weekNumber": 15,
+      "month": 4,
+      "title": "Semaine 15",
+      "baby": {
+        "size": "≈ 10–11 cm",
+        "weight": "≈ 70–100 g",
+        "comparison": "pomme",
+        "development": "Croissance et affinement des traits ; mouvements plus coordonnés.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction régulière", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Connexions en progression", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Branches en développement", "estimatedCompletion": "≈ 25–30 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Activité soutenue", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction débutante", "estimatedCompletion": "≈ 35–40 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Mouvements digestifs légers", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Coordination accrue", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Renforcement du tonus", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Progestérone élevée", "Œstrogènes élevés", "Prolactine discrètement augmentée"],
+        "physiologicalChanges": "Respiration parfois plus ample ; circulation en adaptation.",
+        "feelings": "Physique : douleurs ligamentaires possibles, reflux occasionnels, peau qui s’étire (démangeaisons). Mental : concentration fluctuante et besoin de pauses. Émotionnel : humeur globalement meilleure mais fatigue en soirée. Clé : hydratation, soins cutanés doux, étirements.",
+        "possibleSymptoms": [
+          "Congestion nasale (rhinite)",
+          "Crampes de mollets nocturnes",
+          "Tiraillements bas‑ventre/dos",
+          "Reflux/ballonnements",
+          "Démangeaisons cutanées légères",
+          "Sommeil haché",
+          "Maux de tête légers"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Apports réguliers en protéines ; fruits et légumes variés.",
+          "keyNutrients": ["Fer", "Iode", "Calcium", "DHA/Oméga‑3"],
+          "notes": "Sans dosage ; limiter les produits crus à risque."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : hydratez la peau (ventre, hanches) avec une huile/crème tolérée et buvez par petites gorgées au fil de la journée.",
+      "reassuringMessage": "Les sensations corporelles évoluent ; c’est normal et attendu."
+    },
+    {
+      "weekNumber": 16,
+      "month": 4,
+      "title": "Semaine 16",
+      "baby": {
+        "size": "≈ 11–12 cm",
+        "weight": "≈ 100–120 g",
+        "comparison": "avocat",
+        "development": "Squelette qui se durcit ; mouvements plus fins ; début du réflexe de succion.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Affinement des connexions", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Arborescence progressive", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions en progression", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction active modérée", "estimatedCompletion": "≈ 35–40 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Déglutition/avalement précoce", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Maturation sensorielle", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification plus marquée", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements perceptibles bientôt", "estimatedCompletion": "≈ 40–45 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine", "Prolactine en progression"],
+        "physiologicalChanges": "Tiraillements ligamentaires possibles ; ventre qui s’arrondit.",
+        "feelings": "Physique : ventre plus visible, dos sollicité, tiraillements fréquents aux changements de position. Mental : équilibre plus serein, mais sensibilité aux journées chargées. Émotionnel : confiance et impatience mêlées. Clé : ergonomie, pauses actives, sommeil régulier.",
+        "possibleSymptoms": [
+          "Tiraillements pelviens/ligamentaires",
+          "Nez bouché, gencives sensibles",
+          "Crampes de mollets",
+          "Lombalgies en fin de journée",
+          "Constipation possible",
+          "Varices/jambes lourdes",
+          "Troubles du sommeil légers"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Alimentation variée ; calcium, fer ; hydratation.",
+          "keyNutrients": ["Calcium", "Fer", "Iode", "Vitamine D"],
+          "notes": "Sans dosage ; activité douce si possible."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : dormez sur le côté (gauche si confortable) avec un coussin entre les genoux pour soulager le dos.",
+      "reassuringMessage": "Les changements corporels sont naturels et attendus à ce stade."
+    },
+    {
+      "weekNumber": 17,
+      "month": 4,
+      "title": "Semaine 17",
+      "baby": {
+        "size": "≈ 12–13 cm",
+        "weight": "≈ 140–180 g",
+        "comparison": "poire",
+        "development": "Tissu adipeux en formation ; mouvements plus affirmés.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction efficace", "estimatedCompletion": "≈ 40–50 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Maturation continue", "estimatedCompletion": "≈ 40–50 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Arborescence en croissance", "estimatedCompletion": "≈ 30–35 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Synthèses en progression", "estimatedCompletion": "≈ 40–50 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction modérée", "estimatedCompletion": "≈ 35–45 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Motricité digestive précoce", "estimatedCompletion": "≈ 40–50 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Sens en développement", "estimatedCompletion": "≈ 40–50 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification", "estimatedCompletion": "≈ 40–50 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements actifs", "estimatedCompletion": "≈ 40–50 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Possible perception de mouvements ; confort variable.",
+        "feelings": "Physique : premiers mouvements perçus chez certaines personnes ; confort fluctuant selon les postures. Mental : apaisement global mais vigilance normale. Émotionnel : émerveillement et parfois inquiétudes ponctuelles. Clé : écouter le corps, bouger régulièrement, hydratation.",
+        "possibleSymptoms": [
+          "Tiraillements bas‑ventre",
+          "Crampes de jambes nocturnes",
+          "Nez bouché/congestion",
+          "Reflux après repas copieux",
+          "Jambes lourdes/varicosités",
+          "Fatigue en fin de journée",
+          "Troubles du sommeil"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Sources de fer et de calcium ; fruits et légumes colorés.",
+          "keyNutrients": ["Fer", "Calcium", "Iode", "DHA/Oméga‑3"],
+          "notes": "Sans dosage ; maintenir une hydratation régulière."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : programmez des micro‑pauses actives (2–3 min d’étirements) et surélevez les jambes 10 min en fin de journée.",
+      "reassuringMessage": "Vous vous adaptez progressivement ; c’est une étape importante."
+    },
+    {
+      "weekNumber": 18,
+      "month": 5,
+      "title": "Semaine 18",
+      "baby": {
+        "size": "≈ 14 cm",
+        "weight": "≈ 190–220 g",
+        "comparison": "orange",
+        "development": "Croissance du squelette et des muscles ; oreilles fonctionnelles.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction solide", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Sens et coordination", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Division des voies aériennes", "estimatedCompletion": "≈ 30–40 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Métabolisme en progression", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction présente", "estimatedCompletion": "≈ 40–50 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Déglutition et méconium se forment", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Coordination motrice", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification active", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements plus nets", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine", "Volume sanguin en hausse"],
+        "physiologicalChanges": "Souplesse ligamentaire ; postures à adapter.",
+        "feelings": "Physique : mouvements du bébé plus nets, dos et bassin sollicités ; ajuster les postures. Mental : sentiment d’avancer, parfois petites appréhensions. Émotionnel : lien qui se renforce. Clé : étirements, bas de contention si besoin, pauses régulières.",
+        "possibleSymptoms": [
+          "Tiraillements pelviens/douleurs lombaires",
+          "Gencives sensibles/saignements",
+          "Crampes de mollets",
+          "Jambes lourdes/œdèmes discrets",
+          "Reflux/ballonnements",
+          "Essoufflement à l’effort",
+          "Sommeil interrompu"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Apports en fer, calcium ; poissons gras en quantité adaptée.",
+          "keyNutrients": ["Fer", "Calcium", "DHA/Oméga‑3", "Iode"],
+          "notes": "Sans dosage ; privilégier une alimentation variée."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : étirements doux hanche/dos (position du chat/vache adaptée) et coussin lombaire en position assise prolongée.",
+      "reassuringMessage": "Ressentir des mouvements peut survenir progressivement — chaque grossesse a son rythme."
+    },
+    {
+      "weekNumber": 19,
+      "month": 5,
+      "title": "Semaine 19",
+      "baby": {
+        "size": "≈ 15 cm",
+        "weight": "≈ 240–280 g",
+        "comparison": "pamplemousse",
+        "development": "Peau protégée par le vernix ; sens en développement.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction efficace", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Sens et motricité", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Voies aériennes en expansion", "estimatedCompletion": "≈ 35–45 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonction métabolique", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Urines fœtales", "estimatedCompletion": "≈ 45–50 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Déglutition active", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Connexions sensorielles", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements toniques", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Changements de posture ; circulation augmentée.",
+        "feelings": "Physique : peau qui s’étire (démangeaisons), reflux plus fréquents après repas, crampes nocturnes. Mental : concentration variable, besoin de calme. Émotionnel : sensibilité aux bruits/agitation. Clé : fractionner les repas, s’étirer avant le coucher.",
+        "possibleSymptoms": [
+          "Reflux/pyrosis après les repas",
+          "Douleurs dorsales/lombalgies",
+          "Crampes nocturnes des mollets",
+          "Constipation ou transit lent",
+          "Œdèmes discrets en fin de journée",
+          "Rhinite/congestion nasale",
+          "Troubles du sommeil"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Fibres, protéines, produits laitiers ou alternatives.",
+          "keyNutrients": ["Calcium", "Fer", "Vitamine D", "Iode"],
+          "notes": "Sans dosage ; collations saines si faim accrue."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : autosoin du bas du dos (bouillotte tiède, massage léger) et bain tiède des pieds en soirée si jambes lourdes.",
+      "reassuringMessage": "Les ajustements corporels sont normaux. Ralentir aide souvent au confort."
+    },
+    {
+      "weekNumber": 20,
+      "month": 5,
+      "title": "Semaine 20",
+      "baby": {
+        "size": "≈ 16 cm",
+        "weight": "≈ 300–350 g",
+        "comparison": "banane",
+        "development": "Mi‑parcours ; mouvements souvent perceptibles ; croissance soutenue.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction robuste", "estimatedCompletion": "≈ 50–55 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Affinement sensoriel", "estimatedCompletion": "≈ 50–55 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Arborescence en cours", "estimatedCompletion": "≈ 35–45 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Activité stable", "estimatedCompletion": "≈ 50–55 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction présente", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Péristaltisme précoce", "estimatedCompletion": "≈ 50–55 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Motricité plus fine", "estimatedCompletion": "≈ 50–55 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification continue", "estimatedCompletion": "≈ 50–55 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Renforcement", "estimatedCompletion": "≈ 50–55 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Progestérone (influence le transit)"],
+        "physiologicalChanges": "Énergie variable ; appétit parfois accru.",
+        "feelings": "Physique : mi‑parcours. Mouvements souvent perceptibles ; jambes lourdes possibles. Mental : étape symbolique (échographie morphologique) avec mélange d’impatience et de soulagement. Émotionnel : stabilité globale mais fatigue en fin de journée. Clé : bas de contention si besoin, marche douce, hydratation.",
+        "possibleSymptoms": [
+          "Mouvements du bébé plus réguliers",
+          "Crampes de jambes",
+          "Reflux/ballonnements",
+          "Jambes lourdes/œdèmes légers",
+          "Varicosités",
+          "Tiraillements ligamentaires",
+          "Troubles du sommeil"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Apports en calcium et fer ; fruits et légumes.",
+          "keyNutrients": ["Fer", "Calcium", "Iode", "DHA/Oméga‑3"],
+          "notes": "Sans dosage ; activité douce selon confort."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : préparez une routine du soir apaisante (écrans coupés, lumière douce, étirements, boisson tiède) et utilisez un coussin d’allaitement pour la position.",
+      "reassuringMessage": "Sentir le bébé bouger est souvent rassurant, mais le rythme varie d’une personne à l’autre."
+    },
+    {
+      "weekNumber": 21,
+      "month": 5,
+      "title": "Semaine 21",
+      "baby": {
+        "size": "≈ 26–27 cm (tête‑talons)",
+        "weight": "≈ 350–450 g",
+        "comparison": "carotte",
+        "development": "Croissance et prise de poids ; mouvements plus coordonnés.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Connexions sensorielles", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Début de maturation des alvéoles (précoce)", "estimatedCompletion": "≈ 40–50 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Métabolisme fonctionnel", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction présente", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Déglutition active", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Coordination motrice", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus en hausse", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine", "Volume sanguin en hausse"],
+        "physiologicalChanges": "Prise de poids progressive ; circulation sanguine accrue.",
+        "feelings": "Physique : mouvements plus coordonnés, jambes lourdes possibles et crampes nocturnes. Mental : besoin de pauses au cours de la journée. Émotionnel : équilibre global mais fatigue en soirée. Clé : fractionner les repas si reflux, surélever les jambes, s’hydrater.",
+        "possibleSymptoms": [
+          "Jambes lourdes/varicosités",
+          "Reflux/pyrosis",
+          "Crampes nocturnes",
+          "Douleurs lombaires modérées",
+          "Œdèmes discrets en fin de journée",
+          "Sommeil parfois haché",
+          "Essoufflement léger à l’effort"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Protéines, produits laitiers ou alternatives, fruits et légumes.",
+          "keyNutrients": ["Fer", "Calcium", "Vitamine D", "Iode"],
+          "notes": "Sans dosage ; fractionner les repas si reflux."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : surélevez les jambes 10–15 min en fin de journée, buvez par petites gorgées et marchez doucement pour alléger la sensation de jambes lourdes.",
+      "reassuringMessage": "Les besoins évoluent progressivement. Prenez le temps de vous reposer."
+    },
+    {
+      "weekNumber": 22,
+      "month": 5,
+      "title": "Semaine 22",
+      "baby": {
+        "size": "≈ 27–28 cm (tête‑talons)",
+        "weight": "≈ 450–550 g",
+        "comparison": "poivron",
+        "development": "Développement sensoriel ; peau encore fine ; coordination croissante.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Pompe efficace", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Affinement sensoriel", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Maturation progressive", "estimatedCompletion": "≈ 40–50 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions métaboliques", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 50–55 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Fonction digestive en place (précoce)", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Coordination accrue", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements vigoureux", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Respiration parfois plus courte ; appétit variable.",
+        "feelings": "Physique : souffle plus court à l’effort, jambes lourdes, reflux après repas. Mental : besoin d’anticiper les pauses et les collations. Émotionnel : globalement serein, avec des fluctuations normales. Clé : posture adaptée, bas de contention si besoin, hydratation.",
+        "possibleSymptoms": [
+          "Essoufflement léger",
+          "Reflux/ballonnements",
+          "Œdèmes légers chevilles/pieds",
+          "Jambes lourdes/varicosités",
+          "Crampes de mollets",
+          "Douleurs dorsales",
+          "Sommeil interrompu"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Apport en protéines, fibres ; hydratation suffisante.",
+          "keyNutrients": ["Fer", "Calcium", "Iode", "DHA/Oméga‑3"],
+          "notes": "Sans dosage ; adapter les repas selon confort."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : fractionnez les repas et évitez de vous allonger juste après manger ; ouvrez la cage thoracique par de petits étirements pour faciliter le souffle.",
+      "reassuringMessage": "Des ajustements simples de posture et de rythme peuvent améliorer le confort."
+    },
+    {
+      "weekNumber": 23,
+      "month": 6,
+      "title": "Semaine 23",
+      "baby": {
+        "size": "≈ 28–30 cm (tête‑talons)",
+        "weight": "≈ 500–600 g",
+        "comparison": "aubergine",
+        "development": "Croissance et dépôts de graisse ; poumons immatures mais en progression.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction rythmée", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Connexions en hausse", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Alvéoles immatures", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions stables", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction présente", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Motricité digestive", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Coordination", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus musculaire", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Sommeil variable ; charge circulatoire accrue.",
+        "feelings": "Physique : reflux plus fréquent le soir, crampes nocturnes, tiraillements du bas‑ventre. Mental : concentration changeante, besoin d’un environnement calme. Émotionnel : sensibilité aux bruits et à l’agitation. Clé : étirements doux, dîner léger, routine de coucher.",
+        "possibleSymptoms": [
+          "Reflux/pyrosis en soirée",
+          "Crampes des mollets la nuit",
+          "Jambes lourdes/œdèmes légers",
+          "Douleurs lombaires",
+          "Rhinite de grossesse",
+          "Constipation ou transit lent",
+          "Sommeil haché"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Collations saines ; fibres et calcium ; hydratation.",
+          "keyNutrients": ["Fer", "Calcium", "Vitamine D", "Iode"],
+          "notes": "Sans dosage ; surélever la tête du lit en cas de reflux."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : étirez doucement les mollets avant le coucher, mobilisez les chevilles et hydratez‑vous ; un bain tiède des pieds peut apaiser les crampes.",
+      "reassuringMessage": "Ajuster les habitudes de sommeil et de repas peut beaucoup aider."
+    },
+    {
+      "weekNumber": 24,
+      "month": 6,
+      "title": "Semaine 24",
+      "baby": {
+        "size": "≈ 30–31 cm (tête‑talons)",
+        "weight": "≈ 600–700 g",
+        "comparison": "maïs",
+        "development": "Poumons continuent leur maturation ; mouvements réguliers.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Développement continu", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Maturation des structures alvéolaires", "estimatedCompletion": "≈ 45–55 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions métaboliques", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction présente", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Péristaltisme", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réactivité sensorielle", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Renforcement", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Poids et volume sanguin augmentent ; posture à adapter.",
+        "feelings": "Physique : dos plus sollicité, jambes lourdes et reflux possibles. Mental : nécessité de rythmer la journée avec des pauses. Émotionnel : stabilité globale, fatigue selon les nuits. Clé : posture, coussin d’allaitement pour dormir, bas de contention si besoin.",
+        "possibleSymptoms": [
+          "Douleurs dorsales/lombalgies",
+          "Reflux ou brûlures d’estomac",
+          "Œdèmes légers chevilles/pieds",
+          "Crampes nocturnes",
+          "Varicosités/jambes lourdes",
+          "Troubles du sommeil",
+          "Essoufflement léger"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas fractionnés ; produits laitiers ou alternatives ; légumes verts.",
+          "keyNutrients": ["Calcium", "Fer", "Vitamine D", "Iode"],
+          "notes": "Sans dosage ; bas de contention sur avis médical si besoin."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : au travail, soutenez les lombaires, posez bien les pieds au sol et faites une micro‑pause debout/étirements toutes les heures.",
+      "reassuringMessage": "De petits ajustements au quotidien améliorent souvent le confort."
+    },
+    {
+      "weekNumber": 25,
+      "month": 6,
+      "title": "Semaine 25",
+      "baby": {
+        "size": "≈ 31–32 cm (tête‑talons)",
+        "weight": "≈ 700–800 g",
+        "comparison": "chou‑rave",
+        "development": "Prise de poids ; cycles de sommeil ; maturation pulmonaire progressive.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction constante", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Connexions actives", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant en développement", "estimatedCompletion": "≈ 50–60 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions stables", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Motricité digestive", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réactivité en hausse", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus soutenu", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Respiration plus courte ; sommeil parfois fractionné.",
+        "feelings": "Physique : essoufflement léger à l’effort, crampes et reflux fréquents, sommeil perturbé. Mental : besoin d’anticiper le repos et d’alléger les soirées. Émotionnel : irritabilité possible en cas de fatigue. Clé : étirements, hydratation, dîner léger.",
+        "possibleSymptoms": [
+          "Essoufflement léger",
+          "Crampes de jambes",
+          "Reflux/ballonnements",
+          "Jambes lourdes/œdèmes",
+          "Douleurs lombaires",
+          "Sommeil fragmenté",
+          "Maux de tête légers"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Apports en protéines et calcium ; fruits et légumes.",
+          "keyNutrients": ["Protéines", "Calcium", "Fer", "Vitamine D"],
+          "notes": "Sans dosage ; posture et étirements doux utiles."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : instaurez une routine du soir (lumière douce, respiration 4‑6, écrans coupés) pour améliorer un sommeil fragmenté.",
+      "reassuringMessage": "Le sommeil peut être perturbé : des routines apaisantes peuvent aider."
+    },
+    {
+      "weekNumber": 26,
+      "month": 6,
+      "title": "Semaine 26",
+      "baby": {
+        "size": "≈ 32–33 cm (tête‑talons)",
+        "weight": "≈ 800–900 g",
+        "comparison": "courgette",
+        "development": "Système nerveux en maturation ; sens plus affinés.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction efficace", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Maturation nerveuse", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant en progression", "estimatedCompletion": "≈ 55–60 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonction métabolique", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction présente", "estimatedCompletion": "≈ 55–65 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Déglutition/péristaltisme", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réflexes actifs", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation active", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Mouvements soutenus", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Circulation accrue ; œdèmes légers possibles.",
+        "feelings": "Physique : chevilles qui gonflent en fin de journée, reflux et lombalgies possibles. Mental : attention réduite en fin de journée, besoin de calme. Émotionnel : humeur variable selon la qualité du sommeil. Clé : jambes surélevées, pauses, hydratation.",
+        "possibleSymptoms": [
+          "Gonflement chevilles/pieds",
+          "Reflux ou brûlures d’estomac",
+          "Douleurs lombaires/dorsales",
+          "Crampes nocturnes",
+          "Varicosités/jambes lourdes",
+          "Sommeil léger/interrompu",
+          "Fourmillements mains (position)"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Hydratation ; aliments riches en potassium et fibres.",
+          "keyNutrients": ["Potassium (aliments)", "Fibres", "Calcium", "Fer"],
+          "notes": "Sans dosage ; surélever les jambes peut soulager."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : surélevez les jambes, réalisez 2–3 séries de cercles de chevilles et buvez régulièrement pour limiter œdèmes et lourdeurs.",
+      "reassuringMessage": "De petits gestes quotidiens améliorent souvent la sensation de jambes lourdes."
+    },
+    {
+      "weekNumber": 27,
+      "month": 6,
+      "title": "Semaine 27",
+      "baby": {
+        "size": "≈ 33–34 cm (tête‑talons)",
+        "weight": "≈ 900–1000 g",
+        "comparison": "chou‑fleur",
+        "development": "Fin du 2e trimestre ; prise de poids et maturation d’ensemble.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction robuste", "estimatedCompletion": "≈ 65–75 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Maturation active", "estimatedCompletion": "≈ 65–75 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant présent (croissant)", "estimatedCompletion": "≈ 55–60 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonction soutenue", "estimatedCompletion": "≈ 65–75 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Motricité et déglutition", "estimatedCompletion": "≈ 65–75 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Cycles veille‑sommeil", "estimatedCompletion": "≈ 65–75 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification", "estimatedCompletion": "≈ 65–75 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus et mouvements", "estimatedCompletion": "≈ 65–75 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Appétit variable ; sommeil parfois haché.",
+        "feelings": "Physique : fin de 2e trimestre, reflux et crampes possibles, jambes lourdes. Mental : fatigue plus marquée le soir. Émotionnel : besoin de réassurance et d’écoute. Clé : dîner léger, routine de sommeil, étirements.",
+        "possibleSymptoms": [
+          "Reflux/pyrosis",
+          "Crampes nocturnes",
+          "Jambes lourdes/œdèmes",
+          "Tensions ligamentaires",
+          "Constipation/transit lent",
+          "Sommeil haché",
+          "Maux de tête légers"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas légers le soir ; hydratation ; fibres.",
+          "keyNutrients": ["Fibres", "Calcium", "Fer", "Vitamine D"],
+          "notes": "Sans dosage ; routine de couchage apaisante utile."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : dîner léger et étirements doux du dos/hanche ; dormez sur le côté avec un coussin entre les genoux pour mieux récupérer.",
+      "reassuringMessage": "Fin de trimestre : respirez, vous avancez étape par étape."
+    },
+    {
+      "weekNumber": 28,
+      "month": 7,
+      "title": "Semaine 28",
+      "baby": {
+        "size": "≈ 34–37 cm (tête‑talons)",
+        "weight": "≈ 1,0–1,2 kg",
+        "comparison": "salade romaine",
+        "development": "Début du 3e trimestre ; prise de poids plus rapide et maturation pulmonaire progressive. La peau devient moins fine avec l’accumulation de tissu adipeux. Les cycles veille‑sommeil se marquent davantage et les mouvements peuvent paraître plus réguliers. Le système nerveux poursuit son organisation, améliorant coordination et réactivité aux stimuli. Les organes principaux sont en place depuis le 1er trimestre et poursuivent leur maturation fonctionnelle tout au long de ce trimestre.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction stable et efficace", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Connexions en densification", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant en production", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions métaboliques soutenues", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction présente", "estimatedCompletion": "≈ 65–75 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Déglutition et péristaltisme", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Cycles et coordination en progression", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation continue", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus et force en hausse", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Ventre plus volumineux ; essoufflement léger possible ; besoin de pauses plus fréquentes.",
+        "feelings": "Physique : début du 3e trimestre, essoufflement léger, lombalgies et crampes nocturnes possibles. Mental : besoin d’organiser le quotidien pour se ménager. Émotionnel : sensibilité accrue si fatigue. Clé : micro‑pauses, posture, bas de contention si nécessaire.",
+        "possibleSymptoms": [
+          "Reflux/pyrosis",
+          "Douleurs lombaires",
+          "Crampes nocturnes",
+          "Jambes lourdes/œdèmes",
+          "Sommeil perturbé",
+          "Fourmillements mains (canal carpien)",
+          "Essoufflement à l’effort"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Petits repas riches en nutriments ; hydratation régulière ; collation saine si besoin.",
+          "keyNutrients": ["Fer", "Calcium", "Vitamine D", "DHA/Oméga‑3"],
+          "notes": "Conseils généraux sans dosage ; adapter selon la tolérance individuelle."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : alternez activité douce (marche, étirements) et repos ; bas de contention sur avis professionnel si jambes lourdes.",
+      "reassuringMessage": "Chaque jour compte ; écouter votre rythme et privilégier le confort aide à bien traverser ce trimestre."
+    },
+    {
+      "weekNumber": 29,
+      "month": 7,
+      "title": "Semaine 29",
+      "baby": {
+        "size": "≈ 35–38 cm (tête‑talons)",
+        "weight": "≈ 1,1–1,3 kg",
+        "comparison": "butternut (petite)",
+        "development": "Prise de masse progressive ; peau moins translucide ; mouvements parfois amples puis plus calmes selon l’espace. Les sens poursuivent leur développement. Le système nerveux affine la coordination et la régulation des cycles veille‑sommeil. Le gain de poids fœtal devient un élément majeur des prochaines semaines.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction robuste et bien rythmée", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Maturation des réseaux neuronaux", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant en progression", "estimatedCompletion": "≈ 60–70 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions stables", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 65–75 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Fonction digestive en place (pré‑naissance)", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réactivité sensorielle accrue", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation continue", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Force croissante", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Sommeil parfois perturbé ; besoin de s’asseoir ou de s’étirer plus souvent.",
+        "feelings": "Physique : sommeil en dents de scie, reflux, œdèmes légers. Mental : charge mentale plus présente, besoin de soutien. Émotionnel : irritabilité ponctuelle si fatigue. Clé : étirements, pauses, dîner léger, hydratation régulière.",
+        "possibleSymptoms": [
+          "Reflux/pyrosis",
+          "Œdèmes légers chevilles/pieds",
+          "Jambes lourdes/varicosités",
+          "Crampes nocturnes",
+          "Sommeil fragmenté",
+          "Douleurs lombaires",
+          "Fourmillements mains"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas riches en fibres et protéines ; eau répartie sur la journée.",
+          "keyNutrients": ["Fibres", "Protéines", "Calcium", "Fer"],
+          "notes": "Conseils informatifs ; surélever le buste après les repas peut aider au reflux."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : après les repas, surélevez légèrement le buste, faites 3 minutes de respiration calme et étirez les épaules/nuque.",
+      "reassuringMessage": "Les rythmes de sommeil changent fréquemment à ce stade ; installer des routines apaisantes est souvent aidant."
+    },
+    {
+      "weekNumber": 30,
+      "month": 7,
+      "title": "Semaine 30",
+      "baby": {
+        "size": "≈ 36–39 cm (tête‑talons)",
+        "weight": "≈ 1,3–1,5 kg",
+        "comparison": "chou vert",
+        "development": "Croissance continue ; accumulation de réserves énergétiques ; poursuite de la maturation pulmonaire et neurologique. Les mouvements existent toujours mais s’ajustent à l’espace disponible.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Très bonne efficacité", "estimatedCompletion": "≈ 75–85 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Connexions fonctionnelles plus denses", "estimatedCompletion": "≈ 75–85 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant accru", "estimatedCompletion": "≈ 65–75 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Métabolisme soutenu", "estimatedCompletion": "≈ 75–85 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Fonctions coordonnées", "estimatedCompletion": "≈ 75–85 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réactivité aux stimuli", "estimatedCompletion": "≈ 75–85 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Ossification/minéralisation", "estimatedCompletion": "≈ 75–85 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus en hausse", "estimatedCompletion": "≈ 75–85 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Respiration courte ; centre de gravité modifié ; besoin d’aménagements pour le repos.",
+        "feelings": "Physique : essoufflement léger, reflux, crampes et lombalgies possibles ; besoin de positions de repos adaptées. Mental : préparation mentale à l’arrivée du bébé, besoin d’organisation. Émotionnel : mélange d’impatience et de fatigue. Clé : coussins pour le sommeil, pauses, hydratation.",
+        "possibleSymptoms": [
+          "Essoufflement léger",
+          "Crampes et tiraillements",
+          "Reflux/ballonnements",
+          "Douleurs lombaires",
+          "Jambes lourdes/œdèmes",
+          "Troubles du sommeil",
+          "RGO nocturne (reflux la nuit)"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Petites portions, fréquentes ; aliments faciles à digérer ; encas nutritifs.",
+          "keyNutrients": ["Calcium", "DHA/Oméga‑3", "Fer", "Vitamine D"],
+          "notes": "Informations générales sans dosage ; écouter la satiété et la tolérance."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : préparez un coin nuit confortable (coussins, tenue ample) et planifiez des siestes courtes pour récupérer dans la journée.",
+      "reassuringMessage": "Chaque ajustement de posture, de rythme ou d’organisation quotidienne peut améliorer le confort au fil des semaines."
+    },
+    {
+      "weekNumber": 31,
+      "month": 7,
+      "title": "Semaine 31",
+      "baby": {
+        "size": "≈ 37–41 cm (tête‑talons)",
+        "weight": "≈ 1,5–1,7 kg",
+        "comparison": "ananas (taille)",
+        "development": "Prise de poids ; mouvements parfois amples puis plus courts selon la place disponible ; affinement des sens et de la coordination.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction régulière et efficace", "estimatedCompletion": "≈ 80–85 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Maturation fonctionnelle", "estimatedCompletion": "≈ 80–85 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Maturation alvéolaire progressive", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions métaboliques constantes", "estimatedCompletion": "≈ 80–85 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 75–85 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Digestion et déglutition prêtes (pré‑naissance)", "estimatedCompletion": "≈ 80–85 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réponses aux stimuli et cycles plus nets", "estimatedCompletion": "≈ 80–85 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation soutenue", "estimatedCompletion": "≈ 80–85 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus robuste", "estimatedCompletion": "≈ 80–85 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Fatigabilité ; besoin de soutien lombaire ; siestes courtes utiles pour récupérer.",
+        "feelings": "Physique : ventre plus présent, besoin de soutien lombaire et de positions confortables ; sommeil parfois en plusieurs phases. Mental : la préparation devient concrète, besoin d’organisation et de repères. Émotionnel : mélange d’impatience et de sérénité, besoin d’écoute et d’encouragement. Clé : siestes courtes, coussins pour le sommeil, hydratation régulière, gestes doux.",
+        "possibleSymptoms": [
+          "Lombalgies et tensions dorsales",
+          "Reflux/pyrosis",
+          "Jambes lourdes/œdèmes légers",
+          "Crampes nocturnes",
+          "Essoufflement léger à l’effort",
+          "Sommeil morcelé/réveils nocturnes",
+          "Fourmillements des mains (canal carpien)"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Apports protéiques réguliers ; collations légères et digestes ; hydratation.",
+          "keyNutrients": ["Protéines", "Calcium", "Fer", "Magnésium (aliments)"] ,
+          "notes": "Contenu informatif sans dosage ; le repos fractionné peut être bénéfique."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : programmez des micro‑siestes et utilisez un coussin pour caler le ventre et soulager le bas du dos.",
+      "reassuringMessage": "Vous approchez doucement du terme : avancer à votre rythme et prendre soin de votre confort sont des stratégies efficaces et rassurantes."
+    },
+    {
+      "weekNumber": 32,
+      "month": 7,
+      "title": "Semaine 32",
+      "baby": {
+        "size": "≈ 38–42 cm (tête‑talons)",
+        "weight": "≈ 1,7–1,9 kg",
+        "comparison": "melon",
+        "development": "Maturation pulmonaire en cours ; réserves énergétiques en augmentation ; mouvements plus spacés selon la place.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction solide et efficace", "estimatedCompletion": "≈ 80–90 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Maturation des fonctions sensorielles et motrices", "estimatedCompletion": "≈ 80–90 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant présent ; alvéoles en maturation", "estimatedCompletion": "≈ 70–80 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions stables", "estimatedCompletion": "≈ 80–90 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 75–85 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Déglutition/digestion prêtes (pré‑naissance)", "estimatedCompletion": "≈ 80–90 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Coordination et cycles veille‑sommeil plus nets", "estimatedCompletion": "≈ 80–90 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation forte", "estimatedCompletion": "≈ 80–90 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus élevé", "estimatedCompletion": "≈ 80–90 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Mobilité parfois limitée ; besoins de pauses et d’un sommeil de qualité.",
+        "feelings": "Physique : mobilité plus limitée, essoufflement léger à l’effort ; besoin de pauses. Mental : besoin de simplicité et d’anticipation. Émotionnel : sensibilité accrue si la fatigue s’installe. Clé : marche douce, étirements, repas légers le soir et hydratation.",
+        "possibleSymptoms": [
+          "Reflux/ballonnements",
+          "Essoufflement léger",
+          "Œdèmes chevilles/pieds",
+          "Crampes nocturnes",
+          "Douleurs lombaires",
+          "Sommeil perturbé",
+          "Tensions ligamentaires"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas fractionnés ; aliments riches en calcium et fer ; hydratation suffisante.",
+          "keyNutrients": ["Calcium", "Fer", "Vitamine D", "Iode"],
+          "notes": "Conseils généraux sans dosage ; exercices doux si confortables."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : 15 min de marche douce + bain tiède des pieds le soir aident à la détente et au sommeil.",
+      "reassuringMessage": "Votre corps s’adapte à un rythme différent : prendre le temps, s’écouter et aménager son quotidien sont des approches pertinentes et rassurantes."
+    },
+    {
+      "weekNumber": 33,
+      "month": 8,
+      "title": "Semaine 33",
+      "baby": {
+        "size": "≈ 39–43 cm (tête‑talons)",
+        "weight": "≈ 1,9–2,1 kg",
+        "comparison": "pastèque (petite)",
+        "development": "Prise de poids régulière ; peau plus lisse grâce au développement du tissu adipeux ; mouvements parfois moins amples par manque de place mais toujours présents. Les sens se précisent et le système nerveux continue d’affiner la coordination. Le positionnement dans l’utérus peut évoluer, ce qui modifie la perception des coups. Les organes, déjà formés, gagnent en maturité fonctionnelle afin de préparer la naissance.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction efficace et bien rythmée", "estimatedCompletion": "≈ 85–90 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Maturation fonctionnelle et sensorielle", "estimatedCompletion": "≈ 85–90 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Maturation alvéolaire avancée ; surfactant en hausse", "estimatedCompletion": "≈ 75–85 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions métaboliques soutenues", "estimatedCompletion": "≈ 85–90 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 80–90 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Fonction coordonnée (pré‑naissance)", "estimatedCompletion": "≈ 85–90 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réactivité élevée ; cycles plus nets", "estimatedCompletion": "≈ 85–90 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation soutenue ; crâne encore souple", "estimatedCompletion": "≈ 85–90 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Force en hausse ; mouvements toniques", "estimatedCompletion": "≈ 85–90 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Sommeil parfois léger ; besoin de positions confortables ; sensation de poids accrue au niveau du bassin et du dos.",
+        "feelings": "Physique : sensation de poids au bassin et au dos, crampes possibles. Mental : besoin d’apaisement et de repères. Émotionnel : fluctuations normales, envie de se rassurer. Clé : pauses régulières, coussins pour trouver une position confortable, respiration calme.",
+        "possibleSymptoms": [
+          "Reflux/pyrosis",
+          "Crampes nocturnes",
+          "Lourdeurs des jambes/varicosités",
+          "Pression pelvienne",
+          "Douleurs costales ou dorsales",
+          "Sommeil haché",
+          "Œdèmes légers"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas digestes et fractionnés ; hydratation ; apports réguliers en protéines, légumes et produits laitiers ou alternatives.",
+          "keyNutrients": ["Calcium", "Fer", "Vitamine D", "Iode", "DHA/Oméga‑3"],
+          "notes": "Conseils généraux sans dosage ; adapter selon tolérance individuelle."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : respiration calme 4‑6 avant le coucher et bouillotte tiède sur les lombaires si besoin.",
+      "reassuringMessage": "Votre corps s’adapte avec constance. Des pauses, des étirements doux et un rythme apaisé favorisent le confort pour cette fin de grossesse."
+    },
+    {
+      "weekNumber": 34,
+      "month": 8,
+      "title": "Semaine 34",
+      "baby": {
+        "size": "≈ 40–45 cm (tête‑talons)",
+        "weight": "≈ 2,1–2,3 kg",
+        "comparison": "potiron (moyen)",
+        "development": "Maturation générale ; certaines positions peuvent devenir plus stables ; la peau s’épaissit et le vernix persiste. Les mouvements existent mais l’espace restreint les rend plus courts. Le système nerveux et les organes respiratoires poursuivent leur progression, se préparant au passage en milieu extra‑utérin.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Pompe stable et efficace", "estimatedCompletion": "≈ 85–95 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Affinement des circuits", "estimatedCompletion": "≈ 85–95 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant en quantité croissante", "estimatedCompletion": "≈ 80–90 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions métaboliques stables", "estimatedCompletion": "≈ 85–95 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 80–90 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Fonction efficace (pré‑naissance)", "estimatedCompletion": "≈ 85–95 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Cycles veille‑sommeil marqués", "estimatedCompletion": "≈ 85–95 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation forte ; crâne encore malléable", "estimatedCompletion": "≈ 85–95 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus élevé ; mouvements affirmés", "estimatedCompletion": "≈ 85–95 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Respiration parfois plus aisée si le bébé descend ; besoin de repos et d’organisation pratique pour l’arrivée.",
+        "feelings": "Physique : respiration variable, pression pelvienne selon la position. Mental : préparation du quotidien et du matériel. Émotionnel : impatience possible, besoin de soutien. Clé : alternance activité/repos, repas simples, hydratation régulière.",
+        "possibleSymptoms": [
+          "Pression pelvienne",
+          "Reflux (variable)",
+          "Œdèmes légers",
+          "Douleurs lombaires",
+          "Jambes lourdes/varicosités",
+          "Crampes nocturnes",
+          "Troubles du sommeil"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas simples ; bonne hydratation ; apports en calcium et protéines de qualité.",
+          "keyNutrients": ["Calcium", "Vitamine D", "Fer", "Iode"],
+          "notes": "Conseils informatifs ; privilégier confort digestif et hygiène alimentaire."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : reposez‑vous sur le côté avec un coussin entre les genoux ; hydratez‑vous par petites gorgées.",
+      "reassuringMessage": "La fin approche ; écouter vos besoins et anticiper calmement l’accueil du bébé contribuent à un vécu plus serein."
+    },
+    {
+      "weekNumber": 35,
+      "month": 8,
+      "title": "Semaine 35",
+      "baby": {
+        "size": "≈ 42–46 cm (tête‑talons)",
+        "weight": "≈ 2,3–2,6 kg",
+        "comparison": "pastèque (petite)",
+        "development": "Prise de poids soutenue ; peau plus lisse ; organes fonctionnels en maturation finale. Les mouvements sont présents, parfois plus localisés. Le bébé se prépare progressivement à la naissance.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction efficace et robuste", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Maturation continue des fonctions", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Maturation avancée ; surfactant abondant", "estimatedCompletion": "≈ 85–90 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions métaboliques consolidées", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 85–90 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Fonction coordonnée ; déglutition active", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réactivité élevée et cycles réguliers", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation ; crâne souple pour l’accouchement", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus solide ; mouvements francs", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Fatigue ; besoin de pauses ; préparation pratique à la naissance et à l’accueil.",
+        "feelings": "Physique : fatigue plus sensible le soir, besoin de positions confortables et de pauses. Mental : finalisation des préparatifs. Émotionnel : mélange d’excitation et d’appréhension. Clé : étirements doux, hydratation, rythme apaisant avant le coucher.",
+        "possibleSymptoms": [
+          "Pression pelvienne",
+          "Troubles du sommeil",
+          "Reflux",
+          "Lombalgies/douleurs dorsales",
+          "Jambes lourdes/œdèmes",
+          "Crampes nocturnes",
+          "Essoufflement léger"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Petits repas ; fibres ; hydratation ; collations équilibrées.",
+          "keyNutrients": ["Fibres", "Calcium", "Fer", "Vitamine D"],
+          "notes": "Conseils généraux ; favoriser un rythme apaisant avant le coucher."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : préparez tranquillement le sac de maternité et instaurez un rituel du soir apaisant.",
+      "reassuringMessage": "S’accorder du temps pour se reposer, organiser et se projeter renforce souvent la confiance pour les prochaines semaines."
+    },
+    {
+      "weekNumber": 36,
+      "month": 8,
+      "title": "Semaine 36",
+      "baby": {
+        "size": "≈ 44–47 cm (tête‑talons)",
+        "weight": "≈ 2,6–2,9 kg",
+        "comparison": "courge musquée (moyenne)",
+        "development": "Maturation d’ensemble ; peau épaissie ; réserves énergétiques accrues. Le bébé peut adopter une position plus fixe. Les mouvements sont toujours perceptibles, parfois plus localisés. L’organisme se prépare au passage à la vie extra‑utérine.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction très efficace", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Fonctions sensorielles et motrices bien coordonnées", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant présent ; maturité proche", "estimatedCompletion": "≈ 88–92 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Métabolisme consolidé", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 88–92 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Fonction coordonnée (pré‑naissance)", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Cycles veille‑sommeil stables ; réactivité élevée", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Bonne minéralisation ; crâne malléable", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus et force prêts pour la naissance", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Relaxine"],
+        "physiologicalChanges": "Besoin de repos ; respiration parfois plus aisée si le bébé descend ; préparation pratique accentuée.",
+        "feelings": "Physique : besoin de repos fréquent, respiration parfois plus aisée si le bébé descend. Mental : organisation pratique et repères rassurants. Émotionnel : besoin d’être entourée et rassurée. Clé : ralentir, s’hydrater, posture confortable.",
+        "possibleSymptoms": [
+          "Pression pelvienne",
+          "Contractions irrégulières (préparatoires)",
+          "Reflux (variable)",
+          "Douleurs lombaires",
+          "Jambes lourdes/œdèmes",
+          "Troubles du sommeil",
+          "Essoufflement léger"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas simples et digestes ; hydratation ; apports réguliers en protéines et calcium.",
+          "keyNutrients": ["Protéines", "Calcium", "Fer", "Vitamine D"],
+          "notes": "Conseils informatifs ; privilégier le confort digestif et le repos."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : en cas de contractions d’entraînement, respirez lentement, changez de position et prenez une douche tiède.",
+      "reassuringMessage": "Vous êtes tout près du terme. Un rythme doux, une organisation sereine et l’écoute de vos besoins contribuent à vivre cette période avec confiance."
+    },
+    {
+      "weekNumber": 37,
+      "month": 9,
+      "title": "Semaine 37",
+      "baby": {
+        "size": "≈ 46–49 cm (tête‑talons)",
+        "weight": "≈ 2,8–3,0 kg",
+        "comparison": "gros melon",
+        "development": "Bébé considéré à terme (précoce) selon de nombreux référentiels. La prise de poids se poursuit, la peau est plus lisse et recouverte d’une fine couche de vernix résiduel. Les mouvements sont présents, parfois plus localisés en raison de l’espace réduit. Les systèmes cardiovasculaire, digestif et nerveux affinent leur coordination. La position dans l’utérus (souvent tête en bas) peut rendre certaines sensations plus marquées au niveau du bassin et des côtes. Le développement global vise maintenant la maturité fonctionnelle, en vue de la naissance, avec une variabilité individuelle normale.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Pompe cardiaque très efficace, circulation fœtale fonctionnelle", "estimatedCompletion": "≈ 92–96 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Organisation fonctionnelle élevée, affinement des réseaux", "estimatedCompletion": "≈ 92–96 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant bien présent ; maturité respiratoire proche", "estimatedCompletion": "≈ 90–94 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Fonctions métaboliques consolidées", "estimatedCompletion": "≈ 92–96 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable et continue", "estimatedCompletion": "≈ 90–95 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Fonction coordonnée ; déglutition active", "estimatedCompletion": "≈ 92–96 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réactivité élevée ; cycles veille‑sommeil installés", "estimatedCompletion": "≈ 92–96 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Bonne minéralisation ; crâne malléable pour l’accouchement", "estimatedCompletion": "≈ 92–96 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus robuste ; mouvements toniques localisés", "estimatedCompletion": "≈ 92–96 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Ocytocine (progressive)", "Prostaglandines (préparation)"] ,
+        "physiologicalChanges": "Sensation de poids accrue au niveau du bassin ; besoin de pauses ; respiration parfois plus aisée si le bébé est descendu. Le col peut commencer à s’assouplir. La fatigue est variable ; des siestes courtes peuvent aider. Rester attentive aux mouvements fœtaux est utile, sans comparaison avec d’autres grossesses, chaque rythme étant unique.",
+        "feelings": "Physique : pression pelvienne, contractions d’entraînement possibles, inconfort costal selon la position. Mental : attente plus marquée, besoin de repères simples. Émotionnel : mélange d’impatience et d’émotions variées. Clé : repos, hydratation, mouvements doux, se rassurer avec des informations fiables.",
+        "possibleSymptoms": [
+          "Contractions de Braxton‑Hicks plus fréquentes",
+          "Pression pelvienne",
+          "Envies d’uriner plus fréquentes",
+          "Lombalgies",
+          "Reflux (variable)",
+          "Troubles du sommeil",
+          "Fatigue en fin de journée",
+          "Inconfort costal"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Petits repas digestes, riches en protéines de qualité, légumes et fruits ; hydratation régulière. Privilégier des collations simples et nourrissantes si l’appétit est fractionné.",
+          "keyNutrients": ["Protéines", "Calcium", "Fer", "Vitamine D", "Iode", "Magnésium (aliments)", "Fibres"],
+          "notes": "Conseils informatifs, sans dosage ; adapter selon la tolérance et l’avis des professionnels de santé."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : privilégiez des repas légers, des marches courtes si confortables et des temps de repos réguliers.",
+      "reassuringMessage": "L’approche du terme s’accompagne de variations normales de sensations. Écouter votre corps, vous reposer quand c’est possible et conserver une alimentation simple et régulière contribuent à votre confort. Les repères indiqués sont pédagogiques et ne remplacent pas l’accompagnement médical."
+    },
+    {
+      "weekNumber": 38,
+      "month": 9,
+      "title": "Semaine 38",
+      "baby": {
+        "size": "≈ 49–50 cm (tête‑talons)",
+        "weight": "≈ 3,0–3,2 kg",
+        "comparison": "grosse papaye",
+        "development": "Bébé à terme ; accumulation de réserves énergétiques et maturation finale des systèmes. Les mouvements restent présents, parfois plus courts et ciblés (pieds, mains). Le système nerveux affine les réflexes utiles à la naissance. La variabilité individuelle de taille et de poids est normale. Les sensations maternelles peuvent évoluer d’un jour à l’autre.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Efficacité élevée, préparation à la transition néonatale", "estimatedCompletion": "≈ 94–98 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Fonctions sensorielles et motrices coordonnées", "estimatedCompletion": "≈ 94–98 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant suffisant en progression", "estimatedCompletion": "≈ 92–96 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Métabolisme prêt pour l’adaptation post‑natale", "estimatedCompletion": "≈ 94–98 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction continue", "estimatedCompletion": "≈ 92–96 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Fonction coordonnée ; déglutition/meconium", "estimatedCompletion": "≈ 94–98 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réflexes d’agrippement et de succion prêts", "estimatedCompletion": "≈ 94–98 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Bonne minéralisation ; mobilité cranienne maintenue", "estimatedCompletion": "≈ 94–98 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus soutenu ; mouvements francs", "estimatedCompletion": "≈ 94–98 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Ocytocine (progressive)", "Prostaglandines (préparation)"] ,
+        "physiologicalChanges": "Le bassin peut sembler plus lourd ; les contractions d’entraînement peuvent augmenter. Le col peut s’assouplir davantage. Le sommeil est parfois morcelé ; des rituels apaisants aident. Les mouvements du bébé doivent rester perçus, avec un rythme propre à chaque situation.",
+        "feelings": "Physique : bassin plus lourd, sommeil morcelé, tensions pelviennes. Mental : dernière ligne droite, besoin de simplicité et de soutien. Émotionnel : besoin de réassurance et d’écoute. Clé : respiration, marche douce si confortable, hydratation.",
+        "possibleSymptoms": [
+          "Contractions irrégulières",
+          "Tensions pelviennes",
+          "Envies d’uriner fréquentes",
+          "Reflux (variable)",
+          "Gêne nocturne",
+          "Lombalgies",
+          "Fatigue en fin de journée"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas légers et réguliers ; privilégier les textures faciles ; maintenir une bonne hydratation. Encas à base de yaourt, fruits, noix selon la tolérance.",
+          "keyNutrients": ["Protéines", "Calcium", "Fer", "Vitamine D", "Iode", "Fibres"],
+          "notes": "Informations générales ; ajuster selon tolérance et conseils médicaux."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : pratiquez des respirations longues et lentes ; massez doucement le bas du dos ; buvez à petites gorgées.",
+      "reassuringMessage": "Les derniers jours sont souvent faits d’attente et d’ajustements. Prendre le temps de respirer, marcher doucement si cela est confortable et s’entourer de repères rassurants peut améliorer le bien‑être."
+    },
+    {
+      "weekNumber": 39,
+      "month": 9,
+      "title": "Semaine 39",
+      "baby": {
+        "size": "≈ 50–51 cm (tête‑talons)",
+        "weight": "≈ 3,2–3,4 kg",
+        "comparison": "petite citrouille",
+        "development": "Bébé à terme. Les organes fonctionnent de façon coordonnée et se préparent à la transition de la naissance. Les mouvements sont toujours perceptibles. La position est souvent céphalique, mais chaque situation est particulière et suivie par les équipes soignantes.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Fonction très efficace", "estimatedCompletion": "≈ 96–99 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Organisation élevée ; réponses sensorielles nettes", "estimatedCompletion": "≈ 96–99 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant abondant ; préparation à la respiration aérienne", "estimatedCompletion": "≈ 94–98 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Métabolisme prêt pour l’adaptation post‑natale", "estimatedCompletion": "≈ 96–99 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction stable", "estimatedCompletion": "≈ 94–98 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Digestion/déglutition prêtes (pré‑naissance)", "estimatedCompletion": "≈ 96–99 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réflexes de succion et d’agrippement fonctionnels", "estimatedCompletion": "≈ 96–99 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation solide ; mobilité cranienne utile", "estimatedCompletion": "≈ 96–99 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus rassurant ; mouvements ciblés", "estimatedCompletion": "≈ 96–99 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Ocytocine (progressive)", "Prostaglandines (préparation)"] ,
+        "physiologicalChanges": "Fatigue en fin de journée ; besoin de se reposer et de s’hydrater. Les contractions peuvent être irrégulières et s’intensifier progressivement. Chaque évolution est personnelle et fait l’objet du suivi habituel.",
+        "feelings": "Physique : fin de grossesse, patience nécessaire ; alternance d’énergie et de besoin de repos. Mental : préparation du jour J, besoin de points de repère. Émotionnel : mélange d’impatience et d’émotions intenses. Clé : écoute du corps, hydratation, repos, soutien.",
+        "possibleSymptoms": [
+          "Contractions plus régulières (selon contexte)",
+          "Pression pelvienne marquée",
+          "Troubles du sommeil",
+          "Reflux (variable)",
+          "Envies d’uriner fréquentes",
+          "Lombalgies",
+          "Fatigue en fin de journée"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Alimentation simple, fractionnée ; collations légères ; hydratation régulière. Préparer des en‑cas pratiques pour le jour J peut être utile.",
+          "keyNutrients": ["Protéines", "Calcium", "Fer", "Vitamine D", "Iode", "Magnésium (aliments)"] ,
+          "notes": "Contenu informatif ; à adapter en fonction des conseils médicaux."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : gardez vos affaires prêtes, reposez‑vous quand vous le pouvez et maintenez une routine apaisante.",
+      "reassuringMessage": "Vous êtes à l’approche du grand jour. Il est normal de ressentir un mélange d’impatience et d’émotions variées. Préparer quelques affaires et s’entourer de soutien contribuent à rester sereine."
+    },
+    {
+      "weekNumber": 40,
+      "month": 9,
+      "title": "Semaine 40",
+      "baby": {
+        "size": "≈ 50–52 cm (tête‑talons)",
+        "weight": "≈ 3,3–3,6 kg",
+        "comparison": "grosse citrouille",
+        "development": "Bébé à terme (complet). Les organes sont prêts pour la vie extra‑utérine ; la variabilité de taille et de poids est normale. Les mouvements doivent rester perceptibles, même si l’espace est restreint. La naissance peut survenir à tout moment ; certaines grossesses dépassent 40 semaines et sont suivies selon les recommandations locales.",
+        "organs": {
+          "heart": { "present": true, "developmentStage": "Pompe très efficace", "estimatedCompletion": "≈ 98–100 % (estimation pédagogique)" },
+          "brain": { "present": true, "developmentStage": "Organisation fonctionnelle élevée", "estimatedCompletion": "≈ 98–100 % (estimation pédagogique)" },
+          "lungs": { "present": true, "developmentStage": "Surfactant suffisant ; prêts pour la respiration", "estimatedCompletion": "≈ 96–100 % (estimation pédagogique)" },
+          "liver": { "present": true, "developmentStage": "Métabolisme prêt à l’autonomie", "estimatedCompletion": "≈ 98–100 % (estimation pédagogique)" },
+          "kidneys": { "present": true, "developmentStage": "Fonction continue", "estimatedCompletion": "≈ 96–100 % (estimation pédagogique)" },
+          "digestiveSystem": { "present": true, "developmentStage": "Fonction coordonnée ; préparation à l’alimentation néonatale", "estimatedCompletion": "≈ 98–100 % (estimation pédagogique)" },
+          "nervousSystem": { "present": true, "developmentStage": "Réflexes utiles à la naissance prêts", "estimatedCompletion": "≈ 98–100 % (estimation pédagogique)" },
+          "skeleton": { "present": true, "developmentStage": "Minéralisation ; mobilité cranienne préservée", "estimatedCompletion": "≈ 98–100 % (estimation pédagogique)" },
+          "muscles": { "present": true, "developmentStage": "Tonus et force adéquats", "estimatedCompletion": "≈ 98–100 % (estimation pédagogique)" }
+        }
+      },
+      "mother": {
+        "hormones": ["Œstrogènes", "Progestérone", "Ocytocine (progressive)", "Prostaglandines (préparation)"] ,
+        "physiologicalChanges": "Contractions pouvant devenir régulières ; besoin de repos et d’hydratation. Chaque évolution est suivie par les professionnels de santé selon les recommandations locales.",
+        "feelings": "Physique : contractions plus sensibles ; besoin de repos et d’hydratation. Mental : concentration sur les derniers repères utiles. Émotionnel : mélange d’impatience, d’émotion et de confiance. Clé : respirations apaisantes, soutien et informations fiables.",
+        "possibleSymptoms": [
+          "Contractions régulières",
+          "Perte du bouchon muqueux (possible)",
+          "Pression pelvienne marquée",
+          "Sommeil fragmenté",
+          "Lombalgies",
+          "Reflux (variable)",
+          "Envies d’uriner fréquentes"
+        ],
+        "nutrition": {
+          "recommendedFoods": "Repas digestes ; collations utiles ; hydratation fréquente. Prévoir des en‑cas faciles à emporter peut être aidant.",
+          "keyNutrients": ["Protéines", "Calcium", "Fer", "Vitamine D", "Iode", "Fibres"],
+          "notes": "Informations générales ; à personnaliser avec l’équipe de suivi si besoin."
+        }
+      },
+      "wellbeingTip": "Astuce bien‑être : recentrez‑vous avec des respirations calmes, entourez‑vous de soutien et hydratez‑vous régulièrement.",
+      "reassuringMessage": "L’arrivée du bébé peut se faire prochainement. Rester à l’écoute de votre confort, vous entourer et suivre les recommandations de votre équipe de suivi sont des repères essentiels. Les pourcentages indiqués sont des estimations pédagogiques et ne remplacent pas l’appréciation clinique."
+    }
+  ]
+}

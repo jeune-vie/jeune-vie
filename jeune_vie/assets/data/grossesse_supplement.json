@@ -1,0 +1,756 @@
+{
+  "supplement": [
+    {
+      "weekNumber": 1,
+      "baby": {
+        "perception": "Aucune perception propre au bébé à ce stade. La semaine 1 correspond en pratique au début du cycle et/ou à la période précédant la conception. Il n’y a pas encore d’embryon implanté ni de système nerveux en formation. C’est une phase d’attente et de préparation physiologique (endomètre, hormones) du côté maternel."
+      },
+      "mother": {
+        "feelings": "Physique : Période de cycle (menstruations/ovulation selon votre calendrier). Peu ou pas de signes de grossesse. Seins généralement inchangés, parfois une tension cyclique habituelle. Hormones : FSH et œstrogènes préparent l’ovulation et épaississent l’endomètre ; la progestérone est basse. Mental : Attente, projection et parfois impatience ; tous les ressentis sont normaux à ce stade.",
+        "hormones": [
+          "FSH (préparation folliculaire)",
+          "Œstrogènes en hausse (préparation de l’endomètre)",
+          "Progestérone basse (phase pré‑ovulatoire)"
+        ],
+        "possibleSymptoms": [
+          "Tension légère des seins (cyclique)",
+          "Crampes ou lourdeur pelvienne",
+          "Aucun signe spécifique de grossesse"
+        ]
+      },
+      "sources": [
+        { "label": "OMS — Recommandations de soins prénatals", "url": "https://www.who.int/publications/i/item/9789241549912" },
+        { "label": "NHS — Pregnancy: week by week (overview)", "url": "https://www.nhs.uk/pregnancy/week-by-week/" },
+        { "label": "ACOG — How Your Fetus Grows During Pregnancy", "url": "https://www.acog.org/womens-health/faqs/how-your-fetus-grows-during-pregnancy" },
+        { "label": "Mayo Clinic — Fetal development: Week by week", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/fetal-development/art-20045997" },
+        { "label": "Cleveland Clinic — Fetal Development: Stages of Growth", "url": "https://my.clevelandclinic.org/health/articles/7247-fetal-development-stages-of-growth" },
+        { "label": "INSERM — Dossier Grossesse", "url": "https://www.inserm.fr/dossier/grossesse/" }
+      ]
+    },
+    {
+      "weekNumber": 2,
+      "baby": {
+        "perception": "Pas encore de perception : l’ovulation et la fécondation peuvent survenir vers cette période, mais il n’y a pas d’embryon implanté ni de système sensoriel en place. Le ‘bébé’ n’existe pas encore en tant qu’organisme différencié ; il s’agit au mieux de gamètes ou d’un zygote très précoce avant implantation."
+      },
+      "mother": {
+        "feelings": "Physique : Ovulation possible. La glaire cervicale devient plus fluide/filante. Pas de signe de grossesse encore. Seins : légère tension cyclique possible. Hormones : Pic de LH déclenchant l’ovulation puis montée progressive de la progestérone ; œstrogènes modérés. Mental : Excitation, espoir et vigilance aux sensations, tout cela est normal.",
+        "hormones": [
+          "LH (pic ovulatoire)",
+          "Progestérone en montée post‑ovulatoire",
+          "Œstrogènes modérés"
+        ],
+        "possibleSymptoms": [
+          "Glaire plus abondante/filante",
+          "Crampes légères ou point de côté",
+          "Libido parfois augmentée"
+        ]
+      },
+      "sources": [
+        { "label": "OMS — Recommandations de soins prénatals", "url": "https://www.who.int/publications/i/item/9789241549912" },
+        { "label": "NHS — Pregnancy: week by week (overview)", "url": "https://www.nhs.uk/pregnancy/week-by-week/" },
+        { "label": "ACOG — How Your Fetus Grows During Pregnancy", "url": "https://www.acog.org/womens-health/faqs/how-your-fetus-grows-during-pregnancy" },
+        { "label": "Mayo Clinic — Ovulation and conception (overview)", "url": "https://www.mayoclinic.org/healthy-lifestyle/getting-pregnant/in-depth/ovulation-calculation/art-20046800" },
+        { "label": "Cleveland Clinic — Conception & Early Pregnancy", "url": "https://my.clevelandclinic.org/health/articles/9464-conception" },
+        { "label": "INSERM — Dossier Grossesse", "url": "https://www.inserm.fr/dossier/grossesse/" }
+      ]
+    },
+    {
+      "weekNumber": 3,
+      "baby": {
+        "perception": "Après la fécondation, l’embryon (stade zygote puis morula/blastocyste) ne possède pas de système nerveux. Il n’existe donc aucune perception sensorielle. Les cellules se divisent et le blastocyste migre vers l’utérus pour s’implanter ; les bases du futur développement sont posées, sans capacité sensorielle."
+      },
+      "mother": {
+        "feelings": "Physique : Implantation possible. Spotting très léger et crampes discrètes peuvent survenir. Température parfois élevée. Seins : hypersensibilité discrète ou picotements possibles. Hormones : Début de sécrétion d’hCG si implantation, progestérone élevée, œstrogènes présents. Mental : Intuition et hyper‑vigilance émotionnelle fréquentes.",
+        "hormones": [
+          "Début de sécrétion d’hCG (si implantation)",
+          "Progestérone élevée",
+          "Œstrogènes présents"
+        ],
+        "possibleSymptoms": [
+          "Spotting d’implantation léger",
+          "Crampes légères",
+          "Fatigue discrète"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Early pregnancy signs (overview)", "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/signs-and-symptoms-of-pregnancy/" },
+        { "label": "ACOG — Early Pregnancy Loss (context diagnostics)", "url": "https://www.acog.org/womens-health/faqs/early-pregnancy-loss" },
+        { "label": "Mayo Clinic — Conception: How it works", "url": "https://www.mayoclinic.org/healthy-lifestyle/getting-pregnant/in-depth/conception/art-20045720" },
+        { "label": "Cleveland Clinic — Implantation", "url": "https://my.clevelandclinic.org/health/symptoms/21601-implantation" },
+        { "label": "OMS — Recommandations de soins prénatals", "url": "https://www.who.int/publications/i/item/9789241549912" }
+      ]
+    },
+    {
+      "weekNumber": 4,
+      "baby": {
+        "perception": "Implantation en cours ou récente. Aucun organe sensoriel fonctionnel ; le système nerveux ne s’est pas encore organisé. Pas de perception possible. Les interactions mère‑embryon sont biologiques (hormones, signaux moléculaires), non sensorielles."
+      },
+      "mother": {
+        "feelings": "Physique : Test souvent positif. Seins plus sensibles et lourds, aréoles plus foncées, tubercules de Montgomery plus visibles. Tiraillements pelviens légers possibles. Hormones : hCG en hausse rapide, progestérone élevée, œstrogènes stables à modérés. Mental : Joie, surprise et appréhension peuvent coexister, tout est normal.",
+        "hormones": [
+          "hCG en hausse rapide",
+          "Progestérone élevée",
+          "Œstrogènes stables à modérés"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Week by week: Weeks 1 to 8", "url": "https://www.nhs.uk/pregnancy/week-by-week/1-to-8/" },
+        { "label": "ACOG — Early Pregnancy Symptoms (overview)", "url": "https://www.acog.org/womens-health/faqs/early-pregnancy-symptoms" },
+        { "label": "Mayo Clinic — Pregnancy symptoms: What’s normal, what’s not", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/pregnancy-symptoms/art-20043853" },
+        { "label": "Cleveland Clinic — Early Pregnancy Symptoms", "url": "https://my.clevelandclinic.org/health/articles/9699-pregnancy-symptoms" },
+        { "label": "OMS — Recommandations de soins prénatals", "url": "https://www.who.int/publications/i/item/9789241549912" }
+      ]
+    },
+    {
+      "weekNumber": 5,
+      "baby": {
+        "perception": "Le tube neural commence à se former mais la perception sensorielle n’existe pas. Le cœur débute son activité ; cela ne traduit pas une conscience ni une sensibilité. Aucun sens (audition, vision, goût, odorat) n’est fonctionnel. Les mouvements observables au cours du 2e trimestre sont encore loin.",
+        "weight": "≈ quelques mg (<1 g) — estimation pédagogique",
+        "size": "≈ 2–3 mm",
+        "comparison": "graine de pomme"
+      },
+      "mother": {
+        "feelings": "Physique : Nausées possibles à tout moment de la journée, odorat plus sensible, fatigue marquée. Seins : tension, fourmillements, réseau veineux plus visible et aréoles plus foncées. Mictions plus fréquentes, ballonnements/reflux. Hormones : hCG en forte hausse, progestérone élevée, œstrogènes en augmentation. Mental : Besoin de réassurance et ambivalence fréquente. Fractionnez les repas et hydratez‑vous.",
+        "hormones": [
+          "hCG en forte hausse",
+          "Progestérone élevée",
+          "Œstrogènes en augmentation"
+        ],
+        "possibleSymptoms": [
+          "Nausées et/ou vomissements",
+          "Hypersensibilité aux odeurs",
+          "Seins sensibles ou tendus",
+          "Fatigue marquée, somnolence",
+          "Ballonnements, reflux, salivation accrue",
+          "Mictions plus fréquentes",
+          "Appétit variable, aversions ou envies alimentaires",
+          "Variations d’humeur, émotivité",
+          "Tiraillements pelviens ou ligamentaires légers",
+          "Spotting d’implantation possible (léger)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 5 to 8: symptoms and changes", "url": "https://www.nhs.uk/pregnancy/week-by-week/1-to-8/" },
+        { "label": "ACOG — Morning Sickness (Nausea and Vomiting of Pregnancy)", "url": "https://www.acog.org/womens-health/faqs/morning-sickness-nausea-and-vomiting-of-pregnancy" },
+        { "label": "Mayo Clinic — Nausea during pregnancy", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/morning-sickness/art-20045414" },
+        { "label": "Cleveland Clinic — Hyperemesis Gravidarum", "url": "https://my.clevelandclinic.org/health/diseases/17884-hyperemesis-gravidarum" }
+      ]
+    },
+    {
+      "weekNumber": 6,
+      "baby": {
+        "perception": "Le système nerveux central est en ébauche ; aucune perception consciente ou sensorielle. Les sens (audition, vision, toucher, goût, odorat) ne sont pas fonctionnels. Des contractions cardiaques existent mais ne signifient pas perception. Les premiers réflexes apparaîtront plus tard.",
+        "weight": "≈ 0,1–0,2 g — estimation pédagogique"
+      },
+      "mother": {
+        "feelings": "Physique : Nausées parfois plus intenses, reflux/constipation fréquents. Seins : augmentation du volume, mamelons sensibles, aréoles plus foncées, tubercules de Montgomery plus visibles. Mictions plus fréquentes. Hormones : hCG toujours élevée ; la progestérone ralentit le transit ; œstrogènes en hausse légère. Mental : Irritabilité/émotivité fréquentes, c’est normal.",
+        "hormones": [
+          "hCG élevée",
+          "Progestérone élevée (ralentit le transit)",
+          "Œstrogènes en hausse légère",
+          "Relaxine faible (assouplissement ligamentaire)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Early pregnancy: symptoms and wellbeing", "url": "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/" },
+        { "label": "ACOG — Nutrition During Pregnancy", "url": "https://www.acog.org/womens-health/faqs/nutrition-during-pregnancy" },
+        { "label": "Mayo Clinic — Pregnancy week by week (First trimester)", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week" },
+        { "label": "Cleveland Clinic — First Trimester of Pregnancy", "url": "https://my.clevelandclinic.org/health/articles/7247-first-trimester" }
+      ]}
+    ,
+    {
+      "weekNumber": 7,
+      "baby": {
+        "perception": "Début des mouvements spontanés embryonnaires vers 7–8 semaines, mais ce ne sont pas des réponses sensorielles et le fœtus ne ‘ressent’ pas au sens humain. Les bourgeons des membres se forment ; le système sensoriel n’est pas fonctionnel. Pas d’audition ni de vision. Le toucher perioral n’est pas encore actif.",
+        "weight": "≈ 0,5–0,8 g — estimation pédagogique"
+      },
+      "mother": {
+        "feelings": "Physique : Nausées/hypersensibilité olfactive fréquentes, fatigue importante. Seins : gonflement poursuivi, veines plus visibles, démangeaisons légères possibles liées à l’étirement cutané. Hormones : hCG élevée (proche du pic), progestérone et œstrogènes élevés ; prolactine en hausse modérée. Mental : Humeur contrastée, besoin de soutien et de repos.",
+        "hormones": [
+          "hCG élevée (proche du pic)",
+          "Progestérone élevée",
+          "Œstrogènes en hausse",
+          "Prolactine modérément augmentée"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 1 to 8", "url": "https://www.nhs.uk/pregnancy/week-by-week/1-to-8/" },
+        { "label": "ACOG — Morning Sickness", "url": "https://www.acog.org/womens-health/faqs/morning-sickness-nausea-and-vomiting-of-pregnancy" },
+        { "label": "Mayo Clinic — First trimester: what to expect", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/first-trimester/art-20048455" }
+      ]
+    },
+    {
+      "weekNumber": 8,
+      "baby": {
+        "perception": "Émergence très précoce de la sensibilité cutanée autour de la bouche à partir de 8–10 semaines, mais il s’agit de réflexes primitifs, sans perception consciente. Pas d’audition, pas de vision. Le système nerveux se complexifie progressivement.",
+        "weight": "≈ 1 g — estimation pédagogique"
+      },
+      "mother": {
+        "feelings": "Physique : Les symptômes digestifs peuvent culminer (nausées, reflux, appétit irrégulier, constipation). Seins : lourdeur accrue, sensibilité des mamelons, besoin d’un soutien‑gorge plus confortable. Hormones : hCG proche du pic ; progestérone et œstrogènes élevés ; prolactine en progression. Mental : Fatigue et charge mentale fréquentes, c’est normal ; demandez du soutien.",
+        "hormones": [
+          "hCG proche du pic",
+          "Progestérone élevée",
+          "Œstrogènes élevés",
+          "Prolactine en progression"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Common pregnancy symptoms", "url": "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/" },
+        { "label": "Mayo Clinic — Morning sickness self-care", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/morning-sickness/art-20045414" },
+        { "label": "Cleveland Clinic — Constipation in pregnancy", "url": "https://my.clevelandclinic.org/health/diseases/15275-constipation-during-pregnancy" }
+      ]
+    },
+    {
+      "weekNumber": 9,
+      "baby": {
+        "perception": "Les connexions neuromusculaires progressent ; des mouvements fœtaux existent mais ne sont pas perçus par la mère. Pas d’audition fonctionnelle. Le toucher reste limité et très rudimentaire. Pas de vision ni d’odorat. Les réponses sont réflexes et non conscientes."
+      },
+      "mother": {
+        "feelings": "Physique : Ballonnements/constipation, céphalées possibles. Seins : volume en augmentation, sensibilité persistante ; réseau veineux plus visible. Hormones : hCG élevée (vers le plateau), progestérone et œstrogènes élevés ; prolactine en hausse progressive. Mental : Ambivalence fréquente (joie/inquiétude), normal.",
+        "hormones": [
+          "hCG élevée (vers plateau)",
+          "Progestérone élevée",
+          "Œstrogènes élevés",
+          "Prolactine en hausse progressive"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Week by week (first trimester)", "url": "https://www.nhs.uk/pregnancy/week-by-week/1-to-8/" },
+        { "label": "ACOG — Headaches and Pregnancy", "url": "https://www.acog.org/womens-health/faqs/headaches-and-pregnancy" },
+        { "label": "Mayo Clinic — Constipation during pregnancy", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/expert-answers/pregnancy-constipation/faq-20058593" }
+      ]
+    },
+    {
+      "weekNumber": 10,
+      "baby": {
+        "perception": "Les bourgeons du goût se mettent en place mais ne sont pas encore fonctionnels. Le toucher reste très limité ; l’audition et la vision ne fonctionnent pas. Les mouvements deviennent plus coordonnés mais ne sont pas ressentis par la mère. Pas de perception consciente."
+      },
+      "mother": {
+        "feelings": "Physique : Nausées encore fréquentes, hypersalivation possible, sensibilité aux odeurs. Seins : lourdeur persistante, picotements ; les veines peuvent être plus visibles. Hormones : hCG au plateau, progestérone élevée, œstrogènes élevés. Mental : Montagnes russes émotionnelles et besoin de réassurance, c’est normal.",
+        "hormones": [
+          "hCG au plateau",
+          "Progestérone élevée",
+          "Œstrogènes élevés"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Early pregnancy health", "url": "https://www.nhs.uk/pregnancy/keeping-well/" },
+        { "label": "ACOG — Nutrition During Pregnancy", "url": "https://www.acog.org/womens-health/faqs/nutrition-during-pregnancy" },
+        { "label": "Mayo Clinic — Ginger for nausea in pregnancy (overview)", "url": "https://www.mayoclinic.org/drugs-supplements-ginger/art-20364623" }
+      ]
+    },
+    {
+      "weekNumber": 11,
+      "baby": {
+        "perception": "Le fœtus avale un peu de liquide amniotique ; les mouvements respiratoires d’entraînement commencent. La sensibilité au toucher s’étend progressivement au visage. L’audition n’est pas encore fonctionnelle ; la vision non plus. Réponses toujours réflexes."
+      },
+      "mother": {
+        "feelings": "Physique : Pour certaines, un léger mieux ; pour d’autres, nausées persistantes. Tiraillements ligamentaires possibles. Seins : volume toujours augmenté, parfois démangeaisons liées à l’étirement. Hormones : hCG au plateau puis amorce de baisse ; progestérone et œstrogènes élevés ; relaxine en progression. Mental : Ambivalence fréquente et normale.",
+        "hormones": [
+          "hCG plateau puis légère baisse",
+          "Progestérone élevée",
+          "Œstrogènes élevés",
+          "Relaxine en progression"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 9 to 12", "url": "https://www.nhs.uk/pregnancy/week-by-week/9-to-12/" },
+        { "label": "ACOG — Weeks 9 to 12 (patient education)", "url": "https://www.acog.org/womens-health/pregnancy" },
+        { "label": "Mayo Clinic — First trimester overview", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week" }
+      ]
+    },
+    {
+      "weekNumber": 12,
+      "baby": {
+        "perception": "Réflexes plus visibles (succion, déglutition, flexion des membres). La sensibilité tactile reste limitée et localisée. Aucune audition fonctionnelle, pas de vision opérationnelle. Les réponses neurologiques sont primitives ; on ne parle pas de ‘pensées’."
+      },
+      "mother": {
+        "feelings": "Physique : Fin du 1er trimestre. Les nausées peuvent diminuer, mais cela reste très variable. Seins : plus volumineux, parfois premiers signes très discrets de colostrum (rare, sans gravité). Hormones : hCG diminue progressivement ; progestérone et œstrogènes restent élevés ; prolactine basse à modérée. Mental : Retour d’énergie possible et besoin de réassurance.",
+        "hormones": [
+          "hCG en diminution progressive",
+          "Progestérone élevée",
+          "Œstrogènes élevés",
+          "Prolactine basse à modérée"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Week by week: 9 to 12", "url": "https://www.nhs.uk/pregnancy/week-by-week/9-to-12/" },
+        { "label": "ACOG — Prenatal Care (What to expect)", "url": "https://www.acog.org/womens-health/faqs/prenatal-care" },
+        { "label": "Mayo Clinic — First trimester: what to expect", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/first-trimester/art-20048455" },
+        { "label": "Cleveland Clinic — First Trimester Guide", "url": "https://my.clevelandclinic.org/health/articles/7247-first-trimester" }
+      ]
+    },
+    {
+      "weekNumber": 13,
+      "baby": {
+        "perception": "Début du 2e trimestre. Les mouvements sont plus coordonnés, des réflexes (succion, déglutition) existent. L’audition n’est pas encore fonctionnelle même si les structures de l’oreille évoluent. Les paupières restent closes, pas de vision. Le toucher progresse lentement, sans perception consciente."
+      },
+      "mother": {
+        "feelings": "Physique : Début du 2e trimestre. Pour beaucoup, les nausées diminuent et l’énergie revient. Seins : sensibilité souvent moindre, volume stabilisé ; privilégiez un soutien‑gorge confortable. Hormones : hCG en baisse, tandis que progestérone et œstrogènes poursuivent leur augmentation ; relaxine en progression. Mental : Humeur plus stable, mais des fluctuations restent normales.",
+        "hormones": [
+          "hCG en baisse",
+          "Progestérone en hausse",
+          "Œstrogènes en hausse",
+          "Relaxine en progression"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 13 to 16", "url": "https://www.nhs.uk/pregnancy/week-by-week/13-to-16/" },
+        { "label": "ACOG — Second Trimester of Pregnancy", "url": "https://www.acog.org/womens-health/faqs/the-second-trimester-of-pregnancy" },
+        { "label": "Mayo Clinic — Second trimester: what to expect", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/second-trimester/art-20046444" },
+        { "label": "HAS — Suivi et orientation des femmes enceintes", "url": "https://www.has-sante.fr/jcms/c_2857012/fr/suivi-et-orientation-des-femmes-enceintes" }
+      ]
+    },
+    {
+      "weekNumber": 14,
+      "baby": {
+        "perception": "Début du lanugo et maturation neuromotrice. Le fœtus avale du liquide amniotique, entraînant le système digestif ; cela peut véhiculer des saveurs mais sans ‘goût’ conscient. L’audition n’est pas fonctionnelle ; pas de vision. Toucher très rudimentaire."
+      },
+      "mother": {
+        "feelings": "Physique : Congestion nasale, gencives plus sensibles, appétit parfois meilleur. Seins : peau qui s’étire, aréoles assombries, veines plus apparentes ; confort du soutien‑gorge important. Hormones : Œstrogènes et progestérone élevés ; relaxine et volume sanguin en augmentation. Mental : Libido variable, écoutez votre confort ; tout est normal.",
+        "hormones": [
+          "Œstrogènes élevés",
+          "Progestérone élevée",
+          "Relaxine",
+          "Augmentation du volume sanguin"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 13 to 16", "url": "https://www.nhs.uk/pregnancy/week-by-week/13-to-16/" },
+        { "label": "ACOG — Oral Health Care During Pregnancy", "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2013/08/oral-health-care-during-pregnancy-and-through-the-lifespan" },
+        { "label": "INSERM — Dossier Grossesse", "url": "https://www.inserm.fr/dossier/grossesse/" }
+      ]
+    },
+    {
+      "weekNumber": 15,
+      "baby": {
+        "perception": "Les os de l’oreille moyenne se forment davantage ; l’audition se prépare mais reste non fonctionnelle. Les paupières sont fermées ; pas de vision. Toucher encore limité à des réponses réflexes."
+      },
+      "mother": {
+        "feelings": "Physique : Douleurs ligamentaires et reflux possibles. Seins : veines plus visibles, volume encore en légère augmentation ; démangeaisons légères possibles. Hormones : Progestérone et œstrogènes élevés ; prolactine discrète. Mental : Humeur souvent meilleure, mais l’ambivalence reste possible et normale.",
+        "hormones": [
+          "Progestérone élevée",
+          "Œstrogènes élevés",
+          "Prolactine discrètement augmentée"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 13 to 16", "url": "https://www.nhs.uk/pregnancy/week-by-week/13-to-16/" },
+        { "label": "Mayo Clinic — Heartburn in pregnancy", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/expert-answers/heartburn-during-pregnancy/faq-20058306" }
+      ]
+    },
+    {
+      "weekNumber": 16,
+      "baby": {
+        "perception": "Pour certaines, ‘le bébé bouge’ est perçu entre 16–20 semaines (quickening), mais cela ne traduit pas une perception consciente du côté fœtal. L’audition n’est pas encore pleinement opérationnelle ; la vision est absente. Le goût/odorat restent indirects via le liquide amniotique."
+      },
+      "mother": {
+        "feelings": "Physique : Le ventre s’arrondit ; douleurs lombaires/crampes de mollets possibles. Seins : poursuite de la sensibilité ; chez certaines, quelques gouttes de colostrum peuvent apparaître (rare, normal). Hormones : Progestérone/œstrogènes élevés ; relaxine et prolactine en progression. Mental : Sérénité plus fréquente mais l’inquiétude reste possible.",
+        "hormones": [
+          "Progestérone élevée",
+          "Œstrogènes élevés",
+          "Relaxine",
+          "Prolactine en progression"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 13 to 16", "url": "https://www.nhs.uk/pregnancy/week-by-week/13-to-16/" },
+        { "label": "ACOG — Exercise During Pregnancy", "url": "https://www.acog.org/womens-health/faqs/exercise-during-pregnancy" }
+      ]
+    },
+    {
+      "weekNumber": 17,
+      "baby": {
+        "perception": "Le système tactile s’étend progressivement ; les mouvements sont plus amples. L’audition continue de se mettre en place mais reste limitée. Aucune vision. Les interactions sont surtout mécaniques (mouvements) et physiologiques (déglutition)."
+      },
+      "mother": {
+        "feelings": "Physique : Tiraillements ligamentaires et douleurs de dos possibles, appétit plus soutenu. Seins : croissance progressive, mamelons plus sensibles ; glandes de Montgomery visibles. Hormones : Progestérone/œstrogènes élevés ; relaxine et prolactine poursuivent leur progression. Mental : Perception de ‘bulles’ chez certaines ; normal de ne rien sentir encore.",
+        "hormones": [
+          "Progestérone élevée",
+          "Œstrogènes élevés",
+          "Relaxine",
+          "Prolactine en progression"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 17 to 20", "url": "https://www.nhs.uk/pregnancy/week-by-week/17-to-20/" },
+        { "label": "Mayo Clinic — Back pain in pregnancy", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/pregnancy/art-20046080" }
+      ]
+    },
+    {
+      "weekNumber": 18,
+      "baby": {
+        "perception": "Les structures auditives deviennent plus matures ; une détection des vibrations et sons graves à travers la paroi utérine devient possible, de façon très atténuée. Pas de vision. Toucher en progression. Les réponses restent réflexes."
+      },
+      "mother": {
+        "feelings": "Physique : L’utérus atteint environ le niveau du nombril. Les mouvements du bébé deviennent réguliers (coups de pied légers, pirouettes). L’appétit est souvent marqué ; des chutes de tension peuvent survenir si vous restez debout longtemps. Hormones : La relaxine agit davantage sur les ligaments et articulations, pouvant causer des douleurs lombaires ou pelviennes. Mental : Le lien se renforce ; on imagine la personnalité du bébé et le partenaire peut parfois sentir les mouvements à l’extérieur.",
+        "hormones": [
+          "Relaxine en hausse (assouplissement des ligaments et articulations)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 17 to 20", "url": "https://www.nhs.uk/pregnancy/week-by-week/17-to-20/" },
+        { "label": "ACOG — Ultrasound Exams", "url": "https://www.acog.org/womens-health/faqs/ultrasound-exams" },
+        { "label": "HAS — Suivi et orientation des femmes enceintes", "url": "https://www.has-sante.fr/jcms/c_2857012/fr/suivi-et-orientation-des-femmes-enceintes" }
+      ]
+    },
+    {
+      "weekNumber": 19,
+      "baby": {
+        "perception": "L’audition gagne en sensibilité mais reste très filtrée ; les bruits internes (battements du cœur, souffle maternel) prédominent. Le fœtus déglutit et ‘goûte’ des molécules du liquide amniotique sans conscience. Pas de vision."
+      },
+      "mother": {
+        "feelings": "Physique : La peau du ventre s’étire, pouvant démanger ou devenir sèche ; tiraillements ligamentaires fréquents aux changements de position. Les reins sont très sollicités : buvez suffisamment. Hormones : Les œstrogènes atteignent des niveaux élevés, favorisant une congestion nasale chronique et des rêves plus vifs. Mental : Impatience possible (écho/sexe), recentrage sur l’essentiel et préparation concrète.",
+        "hormones": [
+          "Œstrogènes élevés (congestion nasale, rêves vifs)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 17 to 20", "url": "https://www.nhs.uk/pregnancy/week-by-week/17-to-20/" },
+        { "label": "Mayo Clinic — Stretch marks (overview)", "url": "https://www.mayoclinic.org/diseases-conditions/stretch-marks/symptoms-causes/syc-20353838" }
+      ]
+    },
+    {
+      "weekNumber": 20,
+      "baby": {
+        "perception": "Mouvements réguliers ; réponses au toucher plus fréquentes. L’audition reste limitée mais des sons graves/mouvements rythmiques peuvent être perçus faiblement. La vision n’est pas active."
+      },
+      "mother": {
+        "feelings": "Physique : Milieu de grossesse. Le nombril peut s’aplatir ou ressortir. Essoufflement plus rapide à l’effort ; jambes lourdes en fin de journée. Hormones : La progestérone ralentit nettement le transit, favorisant ballonnements et inconfort après les repas. Mental : Étape symbolique forte (échographie morphologique). Mélange de fierté et d’appréhension, souvent soulagé par l’examen.",
+        "hormones": [
+          "Progestérone élevée (ralentissement du transit)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 17 to 20", "url": "https://www.nhs.uk/pregnancy/week-by-week/17-to-20/" },
+        { "label": "ACOG — Fetal Movement: Counting and Concerns", "url": "https://www.acog.org/womens-health/faqs/fetal-movement-counting" }
+      ]
+    },
+    {
+      "weekNumber": 21,
+      "baby": {
+        "perception": "L’audition s’améliore : le fœtus perçoit des vibrations et sons internes, quelques sons externes amortis. Le toucher se développe ; le fœtus réagit aux changements de position. Pas de vision utilisable."
+      },
+      "mother": {
+        "feelings": "Physique : Cycles veille‑sommeil du bébé plus marqués ; il peut être actif quand vous vous reposez. Crampes nocturnes des mollets possibles (manque de magnésium/calcium) ou compression de certains nerfs par l’utérus. Hormones : Ajustements de l’insuline, période de dépistage du diabète gestationnel. Mental : Humeur globalement stable et sereine ; fatigue intermittente liée aux nuits hachées.",
+        "hormones": [
+          "Ajustements de l’insuline (dépistage DG selon protocole)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 21 to 24", "url": "https://www.nhs.uk/pregnancy/week-by-week/21-to-24/" },
+        { "label": "Mayo Clinic — Sleep during pregnancy", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/pregnancy/art-20046080" }
+      ]
+    },
+    {
+      "weekNumber": 22,
+      "baby": {
+        "perception": "Les papilles gustatives sont plus matures ; exposition aux arômes du liquide amniotique. L’audition progresse, sans compréhension : réponses réflexes aux sons. Toujours pas de vision fonctionnelle."
+      },
+      "mother": {
+        "feelings": "Physique : Seins au sommet du développement pré‑lactation (veines bleutées visibles, aréoles foncées). Peau souvent lumineuse (‘glow’) ; attention aux taches pigmentaires au soleil. Hormones : Le cortisol augmente pour soutenir l’énergie, rendant parfois plus réceptive aux émotions fortes. Mental : Nidification mentale : chambre, vêtements, mode de garde ; besoin d’un environnement sécurisé et organisé.",
+        "hormones": [
+          "Cortisol en hausse physiologique",
+          "Développement mammaire pré‑lactation (influence hormonale)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 21 to 24", "url": "https://www.nhs.uk/pregnancy/week-by-week/21-to-24/" },
+        { "label": "HAS — Suivi et orientation des femmes enceintes", "url": "https://www.has-sante.fr/jcms/c_2857012/fr/suivi-et-orientation-des-femmes-enceintes" }
+      ]
+    },
+    {
+      "weekNumber": 23,
+      "baby": {
+        "perception": "Réflexe de sursaut aux stimuli sonores plus marqué. Début d’alternances veille-sommeil observables ; pas de cycles ‘conscients’. Pas de vision fonctionnelle."
+      },
+      "mother": {
+        "feelings": "Physique : Vous pouvez ressentir les premières contractions de Braxton Hicks : votre ventre devient dur comme du bois pendant 30 secondes, sans douleur. C'est l'utérus qui s'entraîne. Votre centre de gravité a changé, ce qui modifie votre démarche et peut fatiguer vos articulations des chevilles et des genoux. Hormones : La relaxine continue de détendre tous les tissus, y compris les gencives qui peuvent devenir plus molles et saigner au brossage. Mental : Vous devenez plus sensible aux bruits et à l'agitation. Vous avez besoin de calme. Le lien avec le bébé est puissant : vous remarquez qu'il réagit à certaines musiques ou à la voix de ses proches.",
+        "hormones": [
+          "Relaxine (assouplissement des tissus; gencives plus sensibles)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 21 to 24", "url": "https://www.nhs.uk/pregnancy/week-by-week/21-to-24/" },
+        { "label": "ACOG — Preterm Labor and Birth", "url": "https://www.acog.org/womens-health/faqs/preterm-labor-and-birth" }
+      ]
+    },
+    {
+      "weekNumber": 24,
+      "baby": {
+        "perception": "Seuil de viabilité théorique selon contextes. L’audition est plus sensible ; réponses aux voix et sons répétés (habituation) possibles, sans compréhension. Sensibilité à des variations lumineuses très atténuées possible, sans vision."
+      },
+      "mother": {
+        "feelings": "Physique : C'est le seuil de viabilité. Le bébé pourrait techniquement survivre s'il naissait maintenant, ce qui est un grand jalon. De votre côté, vous pouvez avoir des remontées acides (pyrosis) car l'utérus comprime l'estomac. Les yeux peuvent être plus secs ou sensibles à la lumière. Hormones : L'hormone de croissance placentaire est très active pour faire prendre du poids au bébé. Mental : Un sentiment de sécurité s'installe puisque le bébé est 'viable'. Cependant, la prise de poids visible peut commencer à peser sur votre image corporelle. Vous avez besoin d'être rassurée sur votre beauté et votre féminité par votre partenaire.",
+        "hormones": [
+          "Hormone de croissance placentaire (hPL) très active"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 21 to 24", "url": "https://www.nhs.uk/pregnancy/week-by-week/21-to-24/" },
+        { "label": "ACOG — Fetal Movement: Counting", "url": "https://www.acog.org/womens-health/faqs/fetal-movement-counting" }
+      ]
+    },
+    {
+      "weekNumber": 25,
+      "baby": {
+        "perception": "Paupières encore souvent closes ; la rétine se développe. L’audition est robuste pour des bruits internes et certaines vibrations externes. Toucher et proprioception progressent ; aucun ‘ressenti’ conscient."
+      },
+      "mother": {
+        "feelings": "Physique : Vos cheveux n'ont jamais été aussi épais car ils ne tombent plus sous l'effet des hormones. Cependant, la rétention d'eau peut faire gonfler vos doigts (les bagues serrent) et vos chevilles. Vous pouvez commencer à transpirer plus facilement, même sans effort, car votre température interne est plus haute. Hormones : La progestérone détend les parois des veines, ce qui peut favoriser l'apparition de varices ou d'hémorroïdes. Mental : Le sommeil devient un défi. Vous tournez et virez pour trouver une position. Cela peut créer une certaine irritabilité durant la journée due au manque de sommeil récupérateur.",
+        "hormones": [
+          "Progestérone (relâchement des parois veineuses)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 25 to 28", "url": "https://www.nhs.uk/pregnancy/week-by-week/25-to-28/" },
+        { "label": "Mayo Clinic — Carpal tunnel during pregnancy", "url": "https://www.mayoclinic.org/diseases-conditions/carpal-tunnel-syndrome/expert-answers/pregnancy/faq-20058348" }
+      ]
+    },
+    {
+      "weekNumber": 26,
+      "baby": {
+        "perception": "Les paupières commencent à pouvoir s’ouvrir. Réactivité à une forte lumière dirigée sur l’abdomen, mais sans vision détaillée. L’audition continue de s’affiner ; habituation à des sons répétés."
+      },
+      "mother": {
+        "feelings": "Physique : Le bébé commence à ouvrir les yeux dans votre ventre. Ses coups sont maintenant très vigoureux et peuvent parfois être douloureux sous les côtes. Vous pouvez avoir des essoufflements plus fréquents au moindre effort. Le bas de votre dos se cambre davantage pour compenser le poids du ventre. Hormones : Pic d'œstrogènes qui peut provoquer de petites taches rouges sur la peau (angiomes stellaires) qui disparaîtront après l'accouchement. Mental : Vous entrez dans une phase de réflexion sur l'accouchement. Les récits de naissance des autres vous intéressent ou vous effraient. Vous ressentez le besoin de vous préparer physiquement (yoga, piscine, cours de préparation).",
+        "hormones": [
+          "Œstrogènes en pic (angiomes stellaires transitoires)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 25 to 28", "url": "https://www.nhs.uk/pregnancy/week-by-week/25-to-28/" },
+        { "label": "ACOG — Preeclampsia and High Blood Pressure", "url": "https://www.acog.org/womens-health/faqs/preeclampsia-and-high-blood-pressure" }
+      ]
+    },
+    {
+      "weekNumber": 27,
+      "baby": {
+        "perception": "Réactivité sonore marquée (sursaut), rythme veille‑sommeil plus clair, mouvements plus puissants. Perception lumineuse limitée. Pas de ‘pensées’ : réponses neurologiques matures mais non conscientes."
+      },
+      "mother": {
+        "feelings": "Physique : Début officiel du 3ème trimestre. Le fœtus occupe désormais presque tout l'espace utérin. Vous pouvez ressentir des 'hoquets' réguliers : c'est le bébé qui s'entraîne à respirer en avalant du liquide amniotique. Vos seins peuvent être lourds et douloureux par moments. Hormones : La production de prolactine commence à augmenter discrètement pour préparer la future lactation. Mental : Vous commencez à compter les semaines qui vous séparent de la fin. Le travail commence à vous paraître pesant, et vous aspirez à votre congé maternité pour vous concentrer uniquement sur vous et le bébé.",
+        "hormones": [
+          "Prolactine en hausse (préparation de la lactation)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 25 to 28", "url": "https://www.nhs.uk/pregnancy/week-by-week/25-to-28/" },
+        { "label": "Mayo Clinic — Hemorrhoids in pregnancy", "url": "https://www.mayoclinic.org/diseases-conditions/hemorrhoids/expert-answers/pregnancy/faq-20058556" }
+      ]
+    },
+    {
+      "weekNumber": 28,
+      "baby": {
+        "perception": "Entrée dans le 3e trimestre. Les paupières s’ouvrent et se ferment ; perception de la lumière et des contrastes clair/sombre. L’audition est fonctionnelle pour des sons amortis. Déglutition, goût via le liquide amniotique et sens vestibulaire contribuent aux expériences sensorielles."
+      },
+      "mother": {
+        "feelings": "Physique : La fatigue du premier trimestre revient. Porter ce poids supplémentaire demande une énergie folle à votre corps. Vous pouvez avoir des douleurs au niveau de la symphyse pubienne (l'os du pubis) car il s'écarte légèrement sous l'effet des hormones. Hormones : Votre thyroïde est sollicitée au maximum. Mental : Vous êtes plus introvertie. Votre monde intérieur devient plus important que le monde extérieur. Vous pouvez avoir des moments d'anxiété face à l'inconnu de la douleur de l'accouchement, entrecoupés de moments d'impatience hâteuse.",
+        "hormones": [
+          "Fonction thyroïdienne sollicitée"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 29 to 32", "url": "https://www.nhs.uk/pregnancy/week-by-week/29-to-32/" },
+        { "label": "ACOG — Third Trimester of Pregnancy", "url": "https://www.acog.org/womens-health/faqs/the-third-trimester-of-pregnancy" },
+        { "label": "Mayo Clinic — Third trimester: what to expect", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/third-trimester/art-20046490" }
+      ]
+    },
+    {
+      "weekNumber": 29,
+      "baby": {
+        "perception": "Habituation aux sons répétés (le fœtus réagit moins à un stimulus sonore identique répété). Sensibilité à la lumière maintenue, mais la vision reste imprécise. Toucher, proprioception et système vestibulaire stimulés par les mouvements."
+      },
+      "mother": {
+        "feelings": "Physique : Le bébé a de moins en moins de place pour faire des galipettes, alors il donne des coups secs avec les genoux ou les coudes. Vous pouvez avoir des sensations de jambes sans repos le soir. La peau du ventre est tellement tendue qu'elle peut devenir très sensible au toucher. Hormones : Le placenta produit des quantités massives d'hormones qui peuvent affecter votre humeur, vous rendant plus émotive. Mental : Vous avez besoin d'un environnement cocooning. C'est souvent là que l'on finit la valise pour la maternité, juste au cas où. C'est une manière de canaliser votre anxiété en action concrète.",
+        "hormones": [
+          "Production hormonale placentaire importante (hPL, œstrogènes, progestérone)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 29 to 32", "url": "https://www.nhs.uk/pregnancy/week-by-week/29-to-32/" },
+        { "label": "INSERM — Dossier Grossesse", "url": "https://www.inserm.fr/dossier/grossesse/" }
+      ]
+    },
+    {
+      "weekNumber": 30,
+      "baby": {
+        "perception": "Réponses sonores et motrices plus franches ; réactivité aux voix familières (sans compréhension). Perception lumineuse à travers la paroi abdominale. Les sens sont fonctionnels mais immatures."
+      },
+      "mother": {
+        "feelings": "Physique : Votre utérus est à environ 10 cm au-dessus du nombril. La pression sur la vessie est constante, vous avez l'impression d'avoir envie d'uriner toutes les 5 minutes pour seulement quelques gouttes. Votre équilibre est précaire, vous devez faire attention en marchant. Hormones : Le taux de mélatonine peut être perturbé, rendant l'endormissement difficile malgré la fatigue. Mental : Le 'nesting' (l'instinct de nidification) est à son paroxysme. Vous avez un besoin irrépressible de laver les vêtements de bébé, d'organiser les placards et de tout nettoyer. C'est une préparation psychologique à l'accueil.",
+        "hormones": [
+          "Mélatonine (rythme parfois perturbé)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 29 to 32", "url": "https://www.nhs.uk/pregnancy/week-by-week/29-to-32/" },
+        { "label": "ACOG — Anxiety and Pregnancy", "url": "https://www.acog.org/womens-health/faqs/anxiety-and-pregnancy" }
+      ]
+    },
+    {
+      "weekNumber": 31,
+      "baby": {
+        "perception": "Les préférences gustatives futures peuvent être influencées par les molécules présentes dans le liquide amniotique (exposition), sans ‘choix’ conscient. L’audition est bonne pour les bruits internes et la voix maternelle. Sens de l’équilibre actif."
+      },
+      "mother": {
+        "feelings": "Physique : L’utérus est très haut et comprime les poumons, d’où un essoufflement au moindre effort (capacité respiratoire réduite). Le bébé prend ~200 g par semaine, ce qui tend la peau et les muscles abdominaux. Seins lourds avec veines saillantes. Hormones : La relaxine atteint des niveaux élevés, assouplissant aussi toutes les articulations (douleurs de hanches, démarche instable). Mental : Lassitude physique et ‘cerveau de grossesse’ (trous de mémoire, difficulté de concentration). Besoin de ralentir et de se recentrer.",
+        "hormones": [
+          "Relaxine élevée (assouplissement articulaire)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 29 to 32", "url": "https://www.nhs.uk/pregnancy/week-by-week/29-to-32/" },
+        { "label": "HAS — Suivi et orientation des femmes enceintes", "url": "https://www.has-sante.fr/jcms/c_2857012/fr/suivi-et-orientation-des-femmes-enceintes" }
+      ]
+    },
+    {
+      "weekNumber": 32,
+      "baby": {
+        "perception": "Sens tactiles et auditifs bien présents dans l’environnement utérin feutré. Perception de la lumière sans acuité visuelle. Les cycles veille‑sommeil sont plus nets, avec des phases de mouvements rapides (REM)."
+      },
+      "mother": {
+        "feelings": "Physique : Le bébé se met souvent tête en bas ; ses pieds peuvent cogner sous les côtes/sternum. Le volume de liquide amniotique diminue progressivement. Sommeil très haché (pauses pipi, crampes, difficulté à se tourner). Hormones : Les œstrogènes stimulent le colostrum ; les mamelons peuvent parfois fuir légèrement. Mental : Détachement progressif du travail, focalisation sur la logistique de l’accouchement ; peurs de la douleur/de l’inconnu possiblement plus vives.",
+        "hormones": [
+          "Œstrogènes (stimulation du colostrum)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 29 to 32", "url": "https://www.nhs.uk/pregnancy/week-by-week/29-to-32/" },
+        { "label": "Mayo Clinic — Third trimester overview", "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/third-trimester/art-20046490" }
+      ]
+    },
+    {
+      "weekNumber": 33,
+      "baby": {
+        "perception": "Tous les sens de base fonctionnent à leur niveau fœtal (toucher, audition, goût via liquide amniotique, perception lumineuse, équilibre). Le fœtus réagit aux sons, à la lumière vive et aux pressions externes, sans compréhension cognitive."
+      },
+      "mother": {
+        "feelings": "Physique : Œdèmes (mains, pieds, parfois visage) plus marqués ; gencives sensibles ; brûlures d’estomac quasi permanentes (estomac comprimé). Le système immunitaire du bébé se renforce via vos anticorps. Hormones : L’ocytocine commence à être produite en petites quantités, préparant doucement l’utérus. Mental : Sentiment de ‘guerrière’, envie de valider le plan de naissance et de tout finaliser ; lien tactile fort, vous répondez aux mouvements par des caresses.",
+        "hormones": [
+          "Ocytocine (début de production)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 33 to 36", "url": "https://www.nhs.uk/pregnancy/week-by-week/33-to-36/" },
+        { "label": "ACOG — Labor and Delivery", "url": "https://www.acog.org/womens-health/faqs/labor-and-delivery" }
+      ]
+    },
+    {
+      "weekNumber": 34,
+      "baby": {
+        "perception": "Espace plus restreint ; réponses au toucher et aux pressions externes fréquentes. L’audition est bonne pour les sons internes et la voix maternelle. La perception lumineuse existe, sans vision fine."
+      },
+      "mother": {
+        "feelings": "Physique : Nombril souvent ressorti ; engagement progressif du bébé dans le bassin (on respire mieux) mais pression périnéale et vésicale accrue. Décharges électriques possibles dans le col. Hormones : Progestérone encore haute pour prévenir un travail trop précoce, avec fluctuations pouvant entraîner des sautes d’humeur. Mental : Impatience, besoin de présence rassurante ; peur fréquente de ne pas reconnaître le ‘vrai’ travail.",
+        "hormones": [
+          "Progestérone élevée (fluctuations d’humeur)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 33 to 36", "url": "https://www.nhs.uk/pregnancy/week-by-week/33-to-36/" },
+        { "label": "HAS — Hypertension artérielle pendant la grossesse (repères)", "url": "https://www.has-sante.fr/jcms/c_2855783/fr/hypertension-arterielle-chronique-de-la-femme-enceinte" }
+      ]
+    },
+    {
+      "weekNumber": 35,
+      "baby": {
+        "perception": "Réactivité sonore accrue, sursaut possible aux bruits forts ; perception de la lumière et des contacts. Les sens sont proches de leur niveau néonatal mais restent en milieu aquatique amorti."
+      },
+      "mother": {
+        "feelings": "Physique : Le bébé est ‘fini’ et prend surtout du gras. Mouvements limités ; Braxton Hicks plus fréquentes et plus longues mais irrégulières. Dos très sollicité par la cambrure. Hormones : Les endorphines augmentent pour vous préparer au travail et à la gestion de la douleur. Mental : Nidification à son comble ; besoin de bulle calme pour canaliser l’attente.",
+        "hormones": [
+          "Endorphines en hausse (préparation à la douleur)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 33 to 36", "url": "https://www.nhs.uk/pregnancy/week-by-week/33-to-36/" },
+        { "label": "Mayo Clinic — Preterm labor: signs and symptoms", "url": "https://www.mayoclinic.org/diseases-conditions/preterm-labor/symptoms-causes/syc-20376832" }
+      ]
+    },
+    {
+      "weekNumber": 36,
+      "baby": {
+        "perception": "Tête souvent engagée vers le bas ; perception des changements de position, des sons et de la lumière. Réponses motrices adaptées à l’espace réduit."
+      },
+      "mother": {
+        "feelings": "Physique : Étirement cutané maximal ; fatigue intense. Le bébé bouge moins (manque de place) mais ses mouvements sont puissants. Le bouchon muqueux peut s’effriter ou tomber. Hormones : Le placenta commence à vieillir, modifiant subtilement le cocktail hormonal en préparation de la fin de grossesse. Mental : Alternance d’euphorie et de découragement ; hyper‑attention à chaque sensation et contraction.",
+        "hormones": [
+          "Changements hormonaux liés au vieillissement placentaire"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 33 to 36", "url": "https://www.nhs.uk/pregnancy/week-by-week/33-to-36/" },
+        { "label": "ACOG — Signs of Labor", "url": "https://www.acog.org/womens-health/faqs/now-that-you-are-pregnant-signs-of-labor" }
+      ]
+    },
+    {
+      "weekNumber": 37,
+      "baby": {
+        "perception": "Terme ‘à partir de 37 semaines’. Sens auditif et tactile bien développés dans l’environnement utérin. Réactivité à la lumière forte. Les sens sont prêts pour la naissance, dans les limites de la maturation fœtale."
+      },
+      "mother": {
+        "feelings": "Physique : ‘À terme’. Le col commence à se ramollir, s’effacer, parfois s’ouvrir légèrement. Pertes vaginales plus abondantes ; diarrhée possible (le corps se ‘nettoie’). Hormones : Baisse de la progestérone et montée des prostaglandines qui aident à maturer le col. Mental : Soulagement ; vigilance constante, valise prête, téléphone chargé.",
+        "hormones": [
+          "Progestérone en baisse",
+          "Prostaglandines en hausse (maturation du col)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 37 to 40+", "url": "https://www.nhs.uk/pregnancy/week-by-week/37-to-40-plus/" },
+        { "label": "HAS — Déclenchement du travail (repères)", "url": "https://www.has-sante.fr/jcms/c_2724997/fr/declenchement-artificiel-du-travail" }
+      ]
+    },
+    {
+      "weekNumber": 38,
+      "baby": {
+        "perception": "Le fœtus répond aux voix familières, aux pressions et à la lumière vive. Les sens sont proches de l’état néonatal, toujours en milieu amorti. Pas de ‘pensées’ : réponses sensorielles et réflexes complexes."
+      },
+      "mother": {
+        "feelings": "Physique : Le poids du bébé irrite parfois les nerfs sciatiques (douleurs fulgurantes dans les jambes). Seins tendus, prêts pour l’allaitement. Contractions plus douloureuses possibles puis calment. Hormones : L’ocytocine circule davantage, hormone de l’attachement et des contractions. Mental : Temps qui s’étire, irritabilité et besoin d’intimité ; préparation psychologique au grand saut.",
+        "hormones": [
+          "Ocytocine en hausse"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 37 to 40+", "url": "https://www.nhs.uk/pregnancy/week-by-week/37-to-40-plus/" },
+        { "label": "ACOG — Signs of Labor", "url": "https://www.acog.org/womens-health/faqs/now-that-you-are-pregnant-signs-of-labor" }
+      ]
+    },
+    {
+      "weekNumber": 39,
+      "baby": {
+        "perception": "Réactivité aux sons, à la lumière et au toucher. Capacité d’habituation aux stimuli répétés. Tous les sens de base sont prêts pour la vie extra‑utérine, avec maturation qui se poursuivra après la naissance."
+      },
+      "mother": {
+        "feelings": "Physique : Sommeil quasi inexistant, aucune position confortable. Bébé très bas : pression rectale, pré‑travail fréquent (oblige à s’arrêter et respirer). Hormones : Corps saturé d’hormones de préparation ; l’adrénaline traversant le placenta aide le bébé à préparer sa première respiration. Mental : Entre excitation extrême et épuisement ; moins de peur, écoute de l’instinct.",
+        "hormones": [
+          "Adrénaline/Noradrénaline (préparation néonatale)",
+          "Ocytocine et prostaglandines (préparation au travail)"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 37 to 40+", "url": "https://www.nhs.uk/pregnancy/week-by-week/37-to-40-plus/" },
+        { "label": "HAS — Suivi fin de grossesse", "url": "https://www.has-sante.fr/jcms/c_2857012/fr/suivi-et-orientation-des-femmes-enceintes" }
+      ]
+    },
+    {
+      "weekNumber": 40,
+      "baby": {
+        "perception": "À terme, le nouveau‑né est prêt à percevoir les sons, la lumière, les contacts peau à peau, les odeurs et saveurs dès les premières heures. In utero, ces sens étaient amortis ; ils s’affineront rapidement après la naissance."
+      },
+      "mother": {
+        "feelings": "Physique : Terme officiel. Si bébé tarde, le placenta est surveillé. Signes imminents : rupture franche de la poche des eaux ou contractions régulières, intenses, qui ne cèdent pas au repos et se rapprochent. Hormones : Pic d’ocytocine déclenchant le travail final, aidé par une chute brutale de la progestérone. Mental : Lâcher‑prise ; le bébé choisira son moment. Émotions à leur comble (fatigue et joie mêlées).",
+        "hormones": [
+          "Ocytocine en pic (déclenchement du travail)",
+          "Progestérone en chute"
+        ]
+      },
+      "sources": [
+        { "label": "NHS — Weeks 37 to 40+", "url": "https://www.nhs.uk/pregnancy/week-by-week/37-to-40-plus/" },
+        { "label": "ACOG — Labor and Delivery", "url": "https://www.acog.org/womens-health/faqs/labor-and-delivery" },
+        { "label": "OMS — Recommandations de soins prénatals", "url": "https://www.who.int/publications/i/item/9789241549912" }
+      ]
+    }
+  ]
+}

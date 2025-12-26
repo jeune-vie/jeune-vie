@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grossesse semaine par semaine</title>
+  <meta name="description" content="Un accompagnement rassurant de la grossesse, semaine par semaine, basé sur des sources médicales fiables.">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta name="theme-color" content="#ffffff">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Grossesse semaine par semaine",
+    "description": "Un accompagnement rassurant de la grossesse, semaine par semaine, basé sur des sources médicales fiables."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1 class="site-title">Grossesse semaine par semaine</h1>
+        <p class="site-subtitle">Un accompagnement doux, informatif et rassurant tout au long de votre grossesse.</p>
+      </div>
+      <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav id="site-nav" class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#hero">Accueil</a></li>
+          <li><a href="#navigation">Mois & semaines</a></li>
+          <li><a href="#sources">Sources</a></li>
+          <li><a href="#mentions-legales">Mentions légales</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Bienvenue</h2>
+          <p>
+            Ce site a été conçu pour vous accompagner, semaine après semaine, pendant votre grossesse.
+            Vous y trouverez des informations pédagogiques, basées sur des sources médicales fiables,
+            présentées avec douceur et sans alarmisme.
+          </p>
+          <p>
+            Chaque grossesse est unique. Les informations proposées ici sont générales et ne remplacent
+            en aucun cas l’avis d’un professionnel de santé.
+          </p>
+          <a href="#navigation" class="btn-primary">Explorer les mois de grossesse</a>
+
+          
+        </div>
+        <div class="hero-illustration" aria-hidden="true">
+          <div class="pregnancy-illustration">
+            <div class="pregnancy-circle pregnancy-circle-outer"></div>
+            <div class="pregnancy-circle pregnancy-circle-inner"></div>
+          </div>
+          <p class="hero-illustration-caption">
+            Une représentation douce et symbolique de votre grossesse.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="navigation" class="navigation-section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Parcourir la grossesse mois par mois</h2>
+          <p>Sélectionnez un mois, puis une semaine pour découvrir ce qui se passe pour vous et votre bébé.</p>
+        </header>
+
+        <div class="navigation-layout">
+          <section class="months-section" aria-label="Liste des mois de grossesse">
+            <h3 class="section-title">Les 9 mois</h3>
+            <div id="months-grid" class="months-grid" role="list"></div>
+          </section>
+
+          <section class="weeks-section" aria-label="Liste des semaines du mois sélectionné">
+            <header class="weeks-header">
+              <h3 id="weeks-title" class="section-title">Choisissez un mois pour voir les semaines</h3>
+              <p id="weeks-subtitle" class="section-subtitle">Vous pourrez ensuite accéder au détail de chaque semaine.</p>
+            </header>
+            <ul id="weeks-list" class="weeks-list"></ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="week-detail-section" class="week-detail-section">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="week-detail-title">Détail d’une semaine</h2>
+          <p id="week-detail-intro">Sélectionnez une semaine dans la liste pour afficher ici son contenu détaillé.</p>
+        </header>
+        <div id="week-progress" class="progress" role="progressbar" aria-label="Progression de la grossesse" aria-valuemin="1" aria-valuemax="40" aria-valuenow="1">
+          <div class="progress-bar"><span class="progress-label">Semaine 1 / 40</span></div>
+        </div>
+        <article id="week-detail" class="week-detail" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section id="sources" class="sources-section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Sources et références</h2>
+          <p>
+            Les informations présentées sur ce site s’appuient sur des institutions et des ouvrages de référence
+            en santé et en embryologie. Elles sont vulgarisées pour être accessibles à toutes et tous.
+          </p>
+        </header>
+        <div class="sources-content">
+          <ul class="sources-list">
+            <li>Organisation mondiale de la santé (OMS)</li>
+            <li>INSERM (Institut national de la santé et de la recherche médicale)</li>
+            <li>NIH (National Institutes of Health, États-Unis)</li>
+            <li>NHS (National Health Service, Royaume-Uni)</li>
+            <li>Mayo Clinic</li>
+            <li>Cleveland Clinic</li>
+            <li>Ouvrages d’embryologie médicale reconnus</li>
+          </ul>
+          <p class="sources-note">
+            Les pourcentages de développement des organes indiqués sont des <strong>estimations pédagogiques</strong>
+            destinées à aider à la compréhension. Ils ne correspondent pas à des valeurs cliniques exactes.
+            La littérature médicale décrit principalement des stades de développement plutôt que des chiffres précis.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="mentions-legales" class="legal-section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Mentions légales et limites de responsabilité</h2>
+        </header>
+        <div class="legal-content">
+          <p>
+            Ce site est un outil d’information générale sur la grossesse. Il ne remplace en aucun cas
+            une consultation médicale, un suivi de grossesse ou tout avis personnalisé donné par
+            un professionnel de santé (médecin, sage-femme, gynécologue, etc.).
+          </p>
+          <p>
+            En cas de doute, d’inquiétude ou de symptôme inhabituel, il est essentiel de consulter
+            un professionnel de santé. Ne modifiez jamais un traitement ou un suivi médical
+            sans avis médical.
+          </p>
+          <p>Ce site :</p>
+          <ul class="legal-list">
+            <li>ne collecte aucune donnée personnelle ;</li>
+            <li>n’utilise aucun cookie ;</li>
+            <li>ne réalise aucun suivi ou analyse de votre navigation.</li>
+          </ul>
+          <p>
+            L’utilisation de ce site implique l’acceptation de ces limites et de la nature strictement informative de son contenu.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year"></span> Grossesse semaine par semaine. Site informatif, ne remplaçant pas un avis médical.</p>
+      <a href="#hero" class="back-to-top">Revenir en haut de page</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
